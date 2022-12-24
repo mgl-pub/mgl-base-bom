@@ -1,0 +1,12 @@
+# 版本统一管理
+1. 使用方法
+
+```xml
+<dependency>
+    <groupId>tech.mgl</groupId>
+    <artifactId>mgl-base-pom</artifactId>
+    <version>1.0.0</version>
+    <scope>import</scope>
+    <type>pom</type>
+</dependency>
+```
