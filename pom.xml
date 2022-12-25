@@ -8,7 +8,27 @@
   <packaging>pom</packaging>
 
   <name>mgl-base-pom-group</name>
-  <url>http://maven.apache.org</url>
+  <licenses>
+    <license>
+      <name>MGL License, Version 1.0</name>
+      <url>https://www.mgl.tech/licenses/LICENSE-2.0</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>HOTPOT</name>
+      <email>hotpot@mgl.tech</email>
+      <organization>MGL Tech, Inc.</organization>
+      <organizationUrl>https://www.mgl.tech</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://www.mgl.tech</url>
+  </scm>
+  <url>
+    https://mgl.tech/p/mgl-base
+  </url>
+
   <modules>
     <module>mgl-base-spring-boot-pom</module>
     <module>mgl-base-pom</module>

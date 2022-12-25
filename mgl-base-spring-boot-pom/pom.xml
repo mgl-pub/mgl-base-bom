@@ -12,18 +12,69 @@
     <packaging>pom</packaging>
 
     <name>mgl-base-spring-boot-pom</name>
-    <url>http://maven.apache.org</url>
+    <licenses>
+        <license>
+            <name>MGL License, Version 1.0</name>
+            <url>https://www.mgl.tech/licenses/LICENSE-2.0</url>
+        </license>
+    </licenses>
+    <developers>
+        <developer>
+            <name>HOPOT</name>
+            <email>hotpot@mgl.tech</email>
+            <organization>MGL Tech, Inc.</organization>
+            <organizationUrl>https://www.mgl.tech</organizationUrl>
+        </developer>
+    </developers>
+    <scm>
+        <url>https://www.mgl.tech</url>
+    </scm>
+    <url>
+        https://mgl.tech/p/mgl-base
+    </url>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
-        <mgl-base-spring-boot.version>3.0.1</mgl-base-spring-boot.version>
-
-        <mgl-base-spring-boot-starter.version>3.0.1</mgl-base-spring-boot-starter.version>
-
-        <mgl-base-spring-boot-autoconfigure.version>3.0.1</mgl-base-spring-boot-autoconfigure.version>
-
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <mgl-boot.version>3.0.1</mgl-boot.version>
     </properties>
 
-    <distributionManagement></distributionManagement>
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-spring-boot-starter</artifactId>
+                <version>${mgl-boot.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-exception</artifactId>
+                <version>${mgl.boot.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-common</artifactId>
+                <version>${mgl.boot.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-mvc</artifactId>
+                <version>${mgl.boot.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-config</artifactId>
+                <version>${mgl.boot.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+    <distributionManagement>
+
+    </distributionManagement>
 </project>
