@@ -33,6 +33,10 @@
     <url>
         https://mgl.tech/p/mgl-base
     </url>
+    <description>
+        mgl-base 依赖包统一管理
+    </description>
+
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>

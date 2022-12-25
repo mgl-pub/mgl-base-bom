@@ -29,8 +29,12 @@
     https://mgl.tech/p/mgl-base
   </url>
 
+  <description>
+    依赖包统一管理
+  </description>
+
   <modules>
-    <module>mgl-base-spring-boot-pom</module>
+    <module>mgl-boot-spring-boot-pom</module>
     <module>mgl-base-pom</module>
   </modules>
 

@@ -7,7 +7,7 @@
         <version>1.0.0</version>
     </parent>
 
-    <artifactId>mgl-base-spring-boot-pom</artifactId>
+    <artifactId>mgl-boot-spring-boot-pom</artifactId>
     <version>3.0.1</version>
     <packaging>pom</packaging>
 
@@ -32,6 +32,10 @@
     <url>
         https://mgl.tech/p/mgl-base
     </url>
+
+    <description>
+        mgl-boot-spring-boot 统一管理
+    </description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
