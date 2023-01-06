@@ -4,7 +4,7 @@
 
   <groupId>tech.mgl</groupId>
   <artifactId>mgl-base-pom-group</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <packaging>pom</packaging>
 
   <name>mgl-base-pom-group</name>
@@ -40,6 +40,12 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <!-- 两个一样用那个都行-->
+    <mgl.boot.version>3.0.1</mgl.boot.version>
+    <mgl-boot.version>3.0.1</mgl-boot.version>
   </properties>
 
   <dependencies>
