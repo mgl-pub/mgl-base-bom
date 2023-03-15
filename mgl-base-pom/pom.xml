@@ -4,13 +4,11 @@
     <parent>
         <groupId>tech.mgl</groupId>
         <artifactId>mgl-base-pom-group</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </parent>
 
     <artifactId>mgl-base-pom</artifactId>
     <packaging>pom</packaging>
-    <version>1.0.0</version>
-
     <name>mgl-base-pom</name>
 
     <licenses>
