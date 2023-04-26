@@ -1,16 +1,11 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <parent>
-        <groupId>tech.mgl</groupId>
-        <artifactId>mgl-base-pom-group</artifactId>
-        <version>1.0.1</version>
-    </parent>
-
-    <artifactId>mgl-base-pom</artifactId>
+    <groupId>tech.mgl</groupId>
+    <artifactId>mgl-base-bom</artifactId>
     <packaging>pom</packaging>
     <name>mgl-base-pom</name>
-
+    <version>2.0.0</version>
     <licenses>
         <license>
             <name>MGL License, Version 1.0</name>
@@ -41,51 +36,6 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <buildNumber>0.1</buildNumber>
-        <!-- <kotlin.version>1.7.0</kotlin.version>-->
-       <!-- <log4j.version>2.17.2</log4j.version>-->
-        <!-- 阿里巴巴开源的数据库连接池 -->
- <!--       <druid.version>1.2.9</druid.version>-->
-
-
-
-        <!-- <snakeyaml.version>1.6</snakeyaml.version>-->
-        <okhttp.version>4.10.0</okhttp.version>
-
-
-        <oshi-core.version>6.4.0</oshi-core.version>
-<!--        <jna.version>5.6.0</jna.version>-->
-<!--        <thymeleaf.version>3.0.11.RELEASE</thymeleaf.version>
-        <thymeleaf-spring5.vsersion>3.0.15.RELEASE</thymeleaf-spring5.vsersion>-->
-       <!-- <mysql.version>8.0.21</mysql.version>-->
-        <!--<jedis.version>2.10.2</jedis.version>-->
-   <!--     <jedis.version>3.2.0</jedis.version>-->
-        <!-- Spring RELEASE -->
-        <!--<spring-framework.version>5.3.19</spring-framework.version>-->
-        <!-- Hibernate / JPA -->
-       <!-- <hibernate.version>5.6.9.Final</hibernate.version>-->
-
-
-
-
-
-
-        <druid-spring-boot-starter.version>1.2.15</druid-spring-boot-starter.version>
-
-
-     <!--   <mybatis-spring-boot-starter.version>2.2.2</mybatis-spring-boot-starter.version>-->
-
-
-        <mybatis-plus-boot-starter.version>3.5.2</mybatis-plus-boot-starter.version>
-        <!-- 一般使用这个 -->
-        <org.ehcache.version>3.10.0</org.ehcache.version>
-
-        <!--<bcprov-jdk15on.version>1.71</bcprov-jdk15on.version>-->
-        <bcprov-jdk18on.version>1.72</bcprov-jdk18on.version>
-
-
-
-        <hutool.version>5.8.10</hutool.version>
-
         <mgl-annotation.version>3.0</mgl-annotation.version>
         <mgl-entity.version>3.1</mgl-entity.version>
         <mgl-exception.version>3.0</mgl-exception.version>
@@ -93,7 +43,7 @@
         <mgl-templates.version>3.0</mgl-templates.version>
         <mgl-res.version>3.0</mgl-res.version>
         <!-- vnchina-utils.version -->
-        <mgl-utils.version>3.1.1</mgl-utils.version>
+        <mgl-utils.version>5.0.0</mgl-utils.version>
     </properties>
 
     <dependencyManagement>
@@ -133,45 +83,6 @@
                 <artifactId>mgl-res</artifactId>
                 <!--<version>0.0.2</version>-->
                 <version>${mgl-res.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>com.alibaba</groupId>
-                <artifactId>druid-spring-boot-starter</artifactId>
-                <version>${druid-spring-boot-starter.version}</version>
-            </dependency>
-
-<!--            <dependency>
-                <groupId>org.mybatis.spring.boot</groupId>
-                <artifactId>mybatis-spring-boot-starter</artifactId>
-                <version>${mybatis-spring-boot-starter.version}</version>
-            </dependency>-->
-            <dependency>
-                <groupId>com.baomidou</groupId>
-                <artifactId>mybatis-plus-boot-starter</artifactId>
-                <version>${mybatis-plus-boot-starter.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.squareup.okhttp3</groupId>
-                <artifactId>okhttp</artifactId>
-                <version>${okhttp.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>com.github.oshi</groupId>
-                <artifactId>oshi-core</artifactId>
-                <version>${oshi-core.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.bouncycastle</groupId>
-                <artifactId>bcprov-jdk18on</artifactId>
-                <version>${bcprov-jdk18on.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>cn.hutool</groupId>
-                <artifactId>hutool-all</artifactId>
-                <version>${hutool.version}</version>
             </dependency>
 
         </dependencies>

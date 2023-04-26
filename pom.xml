@@ -4,7 +4,7 @@
 
   <groupId>tech.mgl</groupId>
   <artifactId>mgl-base-pom-group</artifactId>
-  <version>1.0.1</version>
+  <version>2.0.0</version>
   <packaging>pom</packaging>
 
   <name>mgl-base-pom-group</name>
@@ -34,8 +34,8 @@
   </description>
 
   <modules>
-    <module>mgl-boot-spring-boot-pom</module>
-    <module>mgl-base-pom</module>
+    <module>mgl-boot-spring-boot-bom</module>
+    <module>mgl-base-bom</module>
   </modules>
 
   <properties>
@@ -50,6 +50,4 @@
 
   <dependencies>
   </dependencies>
-
-  <distributionManagement></distributionManagement>
 </project>
