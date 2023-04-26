@@ -5,7 +5,7 @@
     <artifactId>mgl-boot-spring-boot-bom</artifactId>
     <version>3.0.6</version>
     <packaging>pom</packaging>
-    <name>mgl-base-spring-boot-pom</name>
+    <name>mgl-boot-spring-boot-bom</name>
     <licenses>
         <license>
             <name>MGL License, Version 1.0</name>
@@ -37,6 +37,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <mgl-boot.version>3.0.6</mgl-boot.version>
+        <mgl.boot.version>${mgl-boot.version}</mgl.boot.version>
     </properties>
 
     <dependencyManagement>

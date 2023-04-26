@@ -1,53 +1,68 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
 
-  <groupId>tech.mgl</groupId>
-  <artifactId>mgl-base-pom-group</artifactId>
-  <version>2.0.0</version>
-  <packaging>pom</packaging>
+    <groupId>tech.mgl</groupId>
+    <artifactId>mgl-base-bom-group</artifactId>
+    <version>2.0.0</version>
+    <packaging>pom</packaging>
+    <name>mgl-base-bom-group</name>
+    <licenses>
+        <license>
+            <name>MGL License, Version 1.0</name>
+            <url>https://www.mgl.tech/licenses/LICENSE-2.0</url>
+        </license>
+    </licenses>
+    <developers>
+        <developer>
+            <name>HOTPOT</name>
+            <email>hotpot@mgl.tech</email>
+            <organization>MGL Tech, Inc.</organization>
+            <organizationUrl>https://www.mgl.tech</organizationUrl>
+        </developer>
+    </developers>
+    <scm>
+        <url>https://www.mgl.tech</url>
+    </scm>
+    <url>
+        https://mgl.tech/p/mgl-base
+    </url>
 
-  <name>mgl-base-pom-group</name>
-  <licenses>
-    <license>
-      <name>MGL License, Version 1.0</name>
-      <url>https://www.mgl.tech/licenses/LICENSE-2.0</url>
-    </license>
-  </licenses>
-  <developers>
-    <developer>
-      <name>HOTPOT</name>
-      <email>hotpot@mgl.tech</email>
-      <organization>MGL Tech, Inc.</organization>
-      <organizationUrl>https://www.mgl.tech</organizationUrl>
-    </developer>
-  </developers>
-  <scm>
-    <url>https://www.mgl.tech</url>
-  </scm>
-  <url>
-    https://mgl.tech/p/mgl-base
-  </url>
+    <description>
+        依赖包统一管理
+    </description>
 
-  <description>
-    依赖包统一管理
-  </description>
+    <modules>
+        <module>mgl-boot-spring-boot-bom</module>
+        <module>mgl-base-bom</module>
+    </modules>
 
-  <modules>
-    <module>mgl-boot-spring-boot-bom</module>
-    <module>mgl-base-bom</module>
-  </modules>
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-base-bom</artifactId>
+                <version>2.0.0</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-spring-boot-bom</artifactId>
+                <version>3.0.6</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <!-- 两个一样用那个都行-->
-    <mgl.boot.version>3.0.1</mgl.boot.version>
-    <mgl-boot.version>3.0.1</mgl-boot.version>
-  </properties>
 
-  <dependencies>
-  </dependencies>
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    </properties>
+    <dependencies>
+    </dependencies>
 </project>
