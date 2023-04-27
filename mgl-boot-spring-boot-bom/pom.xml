@@ -45,31 +45,9 @@
             <dependency>
                 <groupId>tech.mgl</groupId>
                 <artifactId>mgl-boot-spring-boot-starter</artifactId>
-                <version>${mgl-boot.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-exception</artifactId>
-                <version>${mgl.boot.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-common</artifactId>
-                <version>${mgl.boot.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-mvc</artifactId>
-                <version>${mgl.boot.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-config</artifactId>
-                <version>${mgl.boot.version}</version>
+                <version>3.0.6</version>
+                <type>pom</type>
+                <scope>import</scope>
             </dependency>
         </dependencies>
     </dependencyManagement>

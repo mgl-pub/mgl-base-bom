@@ -48,11 +48,18 @@
             </dependency>
             <dependency>
                 <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-spring-boot-bom</artifactId>
+                <artifactId>mgl-boot-spring-boot-starter</artifactId>
                 <version>3.0.6</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
+            <!--<dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-spring-boot-bom</artifactId>
+                <version>3.0.6</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>-->
         </dependencies>
     </dependencyManagement>
 
