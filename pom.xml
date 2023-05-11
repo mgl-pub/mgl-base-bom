@@ -33,7 +33,7 @@
     </description>
 
     <modules>
-        <module>mgl-boot-spring-boot-bom</module>
+        <module>mgl-cloud-version</module>
         <module>mgl-base-bom</module>
     </modules>
 
@@ -48,7 +48,7 @@
             </dependency>
             <dependency>
                 <groupId>tech.mgl</groupId>
-                <artifactId>mgl-boot-spring-boot-starter</artifactId>
+                <artifactId>mgl-cloud-version</artifactId>
                 <version>3.0.6</version>
                 <type>pom</type>
                 <scope>import</scope>
