@@ -4,13 +4,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mgl</groupId>
-    <version>3.0.6</version>
+    <version>${revision}</version>
     <packaging>pom</packaging>
     <artifactId>mgl-cloud-version</artifactId>
 
     <properties>
         <project.encode>UTF-8</project.encode>
-        <mgl-cloud.version>3.0.6</mgl-cloud.version>
+        <revision>3.0.6</revision>
         <java.version>17</java.version>
         <kotlin.version>1.8.20</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
@@ -86,7 +86,7 @@
         <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
         <poi.version>5.2.3</poi.version>
         <easyexcel.version>3.2.1</easyexcel.version>
-        <redisson.version>3.21.0</redisson.version>
+        <redisson.version>3.21.1</redisson.version>
         <lock4j.version>2.2.4</lock4j.version>
         <xxl-job.version>2.4.0</xxl-job.version>
 
@@ -182,6 +182,34 @@
                         <delimiter>${resource.delimiter}</delimiter>
                     </delimiters>
                     <useDefaultDelimiters>false</useDefaultDelimiters>
+                </configuration>
+            </plugin>
+            <plugin>
+                <!-- 版本管理插件-->
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>flatten-maven-plugin</artifactId>
+                <version>${flatten-maven-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>flatten</id>
+                        <phase>process-resources</phase>
+                        <goals>
+                            <goal>flatten</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>flatten.clean</id>
+                        <phase>clean</phase>
+                        <goals>
+                            <goal>clean</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <updatePomFile>true</updatePomFile>
+                    <outputDirectory>target</outputDirectory>
+                    <flattenMode>resolveCiFriendliesOnly</flattenMode>
+                    <!-- See usage on maven site from link above for details -->
                 </configuration>
             </plugin>
         </plugins>

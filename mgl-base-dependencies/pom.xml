@@ -2,26 +2,26 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>tech.mgl</groupId>
-    <artifactId>mgl-base-bom</artifactId>
+    <artifactId>mgl-base-dependencies</artifactId>
     <packaging>pom</packaging>
-    <name>mgl-base-bom</name>
-    <version>2.0.0</version>
+    <name>mgl-base-dependencies</name>
+    <version>${revision}</version>
     <licenses>
         <license>
             <name>MGL License, Version 1.0</name>
-            <url>https://www.mgl.tech/licenses/LICENSE-2.0</url>
+            <url>https://mgl.tech/licenses/LICENSE-2.0</url>
         </license>
     </licenses>
     <developers>
         <developer>
-            <name>HOPOT</name>
+            <name>HOtPOT</name>
             <email>hotpot@mgl.tech</email>
             <organization>MGL Tech, Inc.</organization>
-            <organizationUrl>https://www.mgl.tech</organizationUrl>
+            <organizationUrl>https://mgl.tech</organizationUrl>
         </developer>
     </developers>
     <scm>
-        <url>https://www.mgl.tech</url>
+        <url>https://mgl.tech</url>
     </scm>
     <url>
         https://mgl.tech/p/mgl-base
@@ -31,6 +31,8 @@
     </description>
 
     <properties>
+        <revision>3.0.6</revision>
+        <flatten-maven-plugin.version>1.4.1</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -89,5 +91,36 @@
     </dependencyManagement>
     <distributionManagement>
     </distributionManagement>
-
+    <build>
+        <plugins>
+            <plugin>
+                <!-- 版本管理插件-->
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>flatten-maven-plugin</artifactId>
+                <version>${flatten-maven-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>flatten</id>
+                        <phase>process-resources</phase>
+                        <goals>
+                            <goal>flatten</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>flatten.clean</id>
+                        <phase>clean</phase>
+                        <goals>
+                            <goal>clean</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <updatePomFile>true</updatePomFile>
+                    <outputDirectory>target</outputDirectory>
+                    <flattenMode>resolveCiFriendliesOnly</flattenMode>
+                    <!-- See usage on maven site from link above for details -->
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>
