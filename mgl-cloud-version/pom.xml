@@ -10,7 +10,7 @@
 
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.0.6</revision>
+        <revision>3.1.0</revision>
         <java.version>17</java.version>
         <kotlin.version>1.8.20</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
@@ -19,6 +19,10 @@
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
+        <spring-cloud.version>2022.0.2</spring-cloud.version>
+        <alibaba.pom.version>3.1.0</alibaba.pom.version>
+        <spring-boot.version>3.1.0</spring-boot.version>
+        <spring-boot-admin.version>3.0.2</spring-boot-admin.version>
 
         <!-- 一些插件版本 -->
         <maven-compiler-plugin.vserion>3.10.1</maven-compiler-plugin.vserion>
@@ -45,10 +49,6 @@
 
         <flatten-maven-plugin.version>1.4.1</flatten-maven-plugin.version>
 
-        <spring-cloud.version>2022.0.2</spring-cloud.version>
-        <alibaba.pom.version>3.0.6</alibaba.pom.version>
-        <spring-boot.version>3.0.6</spring-boot.version>
-        <spring-boot-admin.version>3.0.2</spring-boot-admin.version>
 
 
         <spring-boot.mybatis>3.0.1</spring-boot.mybatis>
