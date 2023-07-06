@@ -10,18 +10,18 @@
 
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.1.0</revision>
+        <revision>3.1.1</revision>
         <java.version>17</java.version>
-        <kotlin.version>1.8.20</kotlin.version>
+        <kotlin.version>1.8.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
-        <spring-cloud.version>2022.0.2</spring-cloud.version>
-        <alibaba.pom.version>3.1.0</alibaba.pom.version>
-        <spring-boot.version>3.1.0</spring-boot.version>
+        <spring-cloud.version>2022.0.3</spring-cloud.version>
+        <alibaba.pom.version>3.1.1</alibaba.pom.version>
+        <spring-boot.version>3.1.1</spring-boot.version>
         <spring-boot-admin.version>3.0.2</spring-boot-admin.version>
 
         <!-- 一些插件版本 -->
@@ -47,29 +47,29 @@
         <maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
         <maven-war-plugin.version>3.3.2</maven-war-plugin.version>
 
-        <flatten-maven-plugin.version>1.4.1</flatten-maven-plugin.version>
+        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
 
 
 
-        <spring-boot.mybatis>3.0.1</spring-boot.mybatis>
-        <mybatis.version>3.5.10</mybatis.version>
+        <spring-boot.mybatis>3.0.2</spring-boot.mybatis>
+        <mybatis.version>3.5.13</mybatis.version>
         <mybatis-plus.version>3.5.3.1</mybatis-plus.version>
 
         <!-- alibaba -->
-        <spring-cloud-alibaba.version>2022.0.0.0-RC1</spring-cloud-alibaba.version>
+        <spring-cloud-alibaba.version>2022.0.0.0-RC2</spring-cloud-alibaba.version>
         <sentinel.version>1.8.6</sentinel.version>
         <seata.version>1.6.1</seata.version>
         <nacos.client.version>2.2.1</nacos.client.version>
         <nacos.config.version>2.0.4</nacos.config.version>
         <!--<dubbo.version>3.1.0</dubbo.version>-->
-        <dubbo.version>3.2.0</dubbo.version>
-        <druid.version>1.2.16</druid.version>
+        <dubbo.version>3.2.3</dubbo.version>
+        <druid.version>1.2.18</druid.version>
         <spring.context.support.version>1.0.11</spring.context.support.version>
 
-        <fastjson.version>1.2.83</fastjson.version>
+        <fastjson.version>2.0.34</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.29</fastjson2.version>
+        <fastjson2.version>2.0.34</fastjson2.version>
         <!-- alibaba end-->
 
 
@@ -81,13 +81,13 @@
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.9</swagger.core.version>
+        <swagger.core.version>2.2.14</swagger.core.version>
         <springdoc.version>1.7.0</springdoc.version>
         <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
         <poi.version>5.2.3</poi.version>
-        <easyexcel.version>3.2.1</easyexcel.version>
-        <redisson.version>3.21.1</redisson.version>
-        <lock4j.version>2.2.4</lock4j.version>
+        <easyexcel.version>3.3.2</easyexcel.version>
+        <redisson.version>3.22.1</redisson.version>
+        <lock4j.version>2.2.5</lock4j.version>
         <xxl-job.version>2.4.0</xxl-job.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
@@ -97,7 +97,7 @@
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>31.1-jre</guava.version>
+        <guava.version>32.1.1-jre</guava.version>
 
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.454</aws-java-sdk-s3.version>
@@ -106,12 +106,12 @@
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
         <tencent.sms.version>3.1.744</tencent.sms.version>
 
-        <satoken.version>1.34.0</satoken.version>
+        <satoken.version>1.35.0.RC</satoken.version>
 
         <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
         <easy-es.version>1.1.1</easy-es.version>
 
-        <hutool.version>5.8.18</hutool.version>
+        <hutool.version>5.8.20</hutool.version>
 
         <lombok.version>1.18.26</lombok.version>
 
@@ -125,7 +125,7 @@
         <jpay.version>2.0.1</jpay.version>
 
         <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
-        <hibernate.version>6.2.0.Final</hibernate.version>
+        <hibernate.version>6.2.6.Final</hibernate.version>
         <native-build-tools-plugin.version>0.9.21</native-build-tools-plugin.version>
     </properties>
 
