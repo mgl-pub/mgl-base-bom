@@ -31,8 +31,8 @@
     </description>
 
     <properties>
-        <revision>3.1.0</revision>
-        <flatten-maven-plugin.version>1.4.1</flatten-maven-plugin.version>
+        <revision>3.1.1</revision>
+        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

@@ -20,7 +20,6 @@
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
         <spring-cloud.version>2022.0.3</spring-cloud.version>
-        <alibaba.pom.version>3.1.1</alibaba.pom.version>
         <spring-boot.version>3.1.1</spring-boot.version>
         <spring-boot-admin.version>3.0.2</spring-boot-admin.version>
 
