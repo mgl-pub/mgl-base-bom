@@ -12,7 +12,7 @@
         <project.encode>UTF-8</project.encode>
         <revision>3.1.1</revision>
         <java.version>17</java.version>
-        <kotlin.version>1.8.21</kotlin.version>
+        <kotlin.version>1.9.0</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -61,7 +61,7 @@
         <nacos.client.version>2.2.1</nacos.client.version>
         <nacos.config.version>2.0.4</nacos.config.version>
         <!--<dubbo.version>3.1.0</dubbo.version>-->
-        <dubbo.version>3.2.3</dubbo.version>
+        <dubbo.version>3.2.4</dubbo.version>
         <druid.version>1.2.18</druid.version>
         <spring.context.support.version>1.0.11</spring.context.support.version>
 
@@ -85,7 +85,7 @@
         <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
         <poi.version>5.2.3</poi.version>
         <easyexcel.version>3.3.2</easyexcel.version>
-        <redisson.version>3.22.1</redisson.version>
+        <redisson.version>3.23.0</redisson.version>
         <lock4j.version>2.2.5</lock4j.version>
         <xxl-job.version>2.4.0</xxl-job.version>
 
@@ -120,8 +120,8 @@
 
         <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
         <!--候选项目-->
-        <sms4j.version>2.0.1</sms4j.version>
-        <jpay.version>2.0.1</jpay.version>
+        <sms4j.version>2.2.0</sms4j.version>
+        <jpay.version>2.9.7-17</jpay.version>
 
         <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
         <hibernate.version>6.2.6.Final</hibernate.version>
