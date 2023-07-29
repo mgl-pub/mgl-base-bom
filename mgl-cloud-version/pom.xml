@@ -85,7 +85,7 @@
         <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
         <poi.version>5.2.3</poi.version>
         <easyexcel.version>3.3.2</easyexcel.version>
-        <redisson.version>3.23.0</redisson.version>
+        <redisson.version>3.23.2</redisson.version>
         <lock4j.version>2.2.5</lock4j.version>
         <xxl-job.version>2.4.0</xxl-job.version>
 
