@@ -7,7 +7,28 @@
     <version>${revision}</version>
     <packaging>pom</packaging>
     <artifactId>mgl-cloud-version</artifactId>
-
+    <name>mgl-cloud-version</name>
+    <licenses>
+        <license>
+            <name>MGL License, Version 1.0</name>
+            <url>https://mgl.tech/licenses/LICENSE-2.0</url>
+        </license>
+    </licenses>
+    <developers>
+        <developer>
+            <name>HOTPOT</name>
+            <email>hotpot@mgl.tech</email>
+            <organization>MGL Tech, Inc.</organization>
+            <organizationUrl>https://mgl.tech</organizationUrl>
+        </developer>
+    </developers>
+    <scm>
+        <url>https://mgl.tech</url>
+    </scm>
+    <url>
+        https://mgl.tech/p/mgl-base
+    </url>
+    <description>mgl-cloud-version</description>
     <properties>
         <project.encode>UTF-8</project.encode>
         <revision>3.1.2</revision>
