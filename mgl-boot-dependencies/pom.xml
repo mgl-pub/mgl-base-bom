@@ -169,6 +169,12 @@
         <justauth.version>1.16.5</justauth.version>
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.517</aws-java-sdk-s3.version>
+
+        <postgresql.version>42.6.0</postgresql.version>
+
+        <oracle-jdbc.version>23.2.0.0</oracle-jdbc.version>
+        <oracle-jdbc10.version>23.2.0.0</oracle-jdbc10.version>
+        <mssql-jdbc.version>12.4.1.jre11</mssql-jdbc.version>
     </properties>
 
     <build>
@@ -264,16 +270,6 @@
 
     <dependencyManagement>
         <dependencies>
-
-            <!-- SpringBoot的依赖配置-->
-            <dependency>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-dependencies</artifactId>
-                <version>${spring-boot.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-
             <!-- mybatis flex bom-->
             <dependency>
                 <groupId>com.mybatis-flex</groupId>
@@ -480,6 +476,28 @@
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk15to18</artifactId>
                 <version>${bouncycastle.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.postgresql</groupId>
+                <artifactId>postgresql</artifactId>
+                <version>${postgresql.version}</version>
+            </dependency>
+
+            <!-- Oracle -->
+            <dependency>
+                <groupId>com.oracle.database.jdbc</groupId>
+                <artifactId>ojdbc-bom</artifactId>
+                <version>${oracle-jdbc.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <!-- SqlServer -->
+            <dependency>
+                <groupId>com.microsoft.sqlserver</groupId>
+                <artifactId>mssql-jdbc</artifactId>
+                <version>${mssql-jdbc.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
