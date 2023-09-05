@@ -46,6 +46,7 @@
         <mgl-res.version>3.0</mgl-res.version>
         <!-- vnchina-utils.version -->
         <mgl-utils.version>5.0.0</mgl-utils.version>
+        <mgl-ip2region.version>1.0</mgl-ip2region.version>
     </properties>
 
     <dependencyManagement>
@@ -87,6 +88,11 @@
                 <version>${mgl-res.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-ip2region</artifactId>
+                <version>${mgl-ip2region.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
     <distributionManagement>

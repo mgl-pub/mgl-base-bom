@@ -41,7 +41,7 @@
     </description>
 
     <modules>
-        <module>mgl-cloud-version</module>
+        <module>mgl-boot-dependencies</module>
         <module>mgl-base-dependencies</module>
     </modules>
 
@@ -50,6 +50,13 @@
             <dependency>
                 <groupId>tech.mgl</groupId>
                 <artifactId>mgl-base-dependencies</artifactId>
+                <version>${revision}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-boot-dependencies</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>
