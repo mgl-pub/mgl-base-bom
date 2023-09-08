@@ -45,6 +45,7 @@
     <modules>
         <module>mgl-boot-dependencies</module>
         <module>mgl-base-dependencies</module>
+        <module>alibaba-bom</module>
     </modules>
 
     <dependencyManagement>
@@ -114,9 +115,12 @@
                 </executions>
             </plugin>
         </plugins>
+
     </build>
 
     <distributionManagement>
         <downloadUrl></downloadUrl>
     </distributionManagement>
+
+
 </project>

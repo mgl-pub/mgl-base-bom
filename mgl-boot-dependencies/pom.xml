@@ -45,6 +45,95 @@
 
         <spring-boot-admin.version>3.1.6</spring-boot-admin.version>
 
+        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
+
+
+        <mybatis-flex.version>1.6.4</mybatis-flex.version>
+
+        <mybatis-plus.version>3.5.3.2</mybatis-plus.version>
+        <mybatis-plus-boot-starter.version>3.0.2</mybatis-plus-boot-starter.version>
+        <mybatis.version>3.5.13</mybatis.version>
+
+        <spring.context.support.version>1.0.11</spring.context.support.version>
+
+
+        <p6spy.version>3.9.1</p6spy.version>
+        <dynamic-ds.version>4.1.3</dynamic-ds.version>
+        <velocity.version>2.3</velocity.version>
+
+        <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
+
+        <swagger.core.version>2.2.14</swagger.core.version>
+        <springdoc.version>1.7.0</springdoc.version>
+        <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
+        <poi.version>5.2.3</poi.version>
+        <redisson.version>3.23.4</redisson.version>
+        <lock4j.version>2.2.5</lock4j.version>
+
+
+        <xxl-job.version>2.4.0</xxl-job.version>
+        <powerjob.version>4.3.6</powerjob.version>
+
+        <!--  <lombok.version>1.18.24</lombok.version>-->
+        <logstash.version>7.3</logstash.version>
+        <elasticsearch.version>7.14.0</elasticsearch.version>
+        <!--
+                <elasticsearch.version>7.14.0</elasticsearch.version>
+        -->
+        <!-- 统一 guava 版本 解决隐式漏洞问题 -->
+        <guava.version>32.1.2-jre</guava.version>
+
+        <!-- OSS 配置 -->
+        <aws-java-sdk-s3.version>1.12.543</aws-java-sdk-s3.version>
+        <okhttp.version>4.11.0</okhttp.version>
+        <!-- SMS 配置 -->
+        <tencent.sms.version>3.1.744</tencent.sms.version>
+
+        <sa-token.version>1.35.0.RC</sa-token.version>
+
+        <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
+        <easy-es.version>1.1.1</easy-es.version>
+
+        <hutool.version>5.8.21</hutool.version>
+
+        <lombok.version>1.18.28</lombok.version>
+
+        <snakeyaml.version>2.0</snakeyaml.version>
+        <jakarta.mail.version>2.0.1</jakarta.mail.version>
+
+
+        <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
+        <!--候选项目-->
+        <sms4j.version>2.2.0</sms4j.version>
+        <jpay.version>2.9.8</jpay.version>
+
+
+        <hibernate.version>6.3.0.Final</hibernate.version>
+        <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
+        <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
+        <native-build-tools-plugin.version>0.9.21</native-build-tools-plugin.version>
+
+
+        <mgl-ip2region.version>1.0</mgl-ip2region.version>
+
+
+        <springdoc.version>2.1.0</springdoc.version>
+        <therapi-javadoc.version>0.15.0</therapi-javadoc.version>
+
+        <mapstruct-plus.version>1.3.5</mapstruct-plus.version>
+        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>
+        <bouncycastle.version>1.72</bouncycastle.version>
+        <justauth.version>1.16.5</justauth.version>
+        <!-- OSS 配置 -->
+        <aws-java-sdk-s3.version>1.12.517</aws-java-sdk-s3.version>
+
+        <postgresql.version>42.6.0</postgresql.version>
+
+        <oracle-jdbc.version>23.2.0.0</oracle-jdbc.version>
+        <oracle-jdbc10.version>23.2.0.0</oracle-jdbc10.version>
+        <mssql-jdbc.version>12.4.1.jre11</mssql-jdbc.version>
+
+
         <!-- 一些插件版本 -->
         <maven-compiler-plugin.vserion>3.10.1</maven-compiler-plugin.vserion>
         <maven-jar-plugin.vserion>3.3.0</maven-jar-plugin.vserion>
@@ -67,114 +156,6 @@
         <maven-source-plugin.version>3.2.1</maven-source-plugin.version>
         <maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
         <maven-war-plugin.version>3.3.2</maven-war-plugin.version>
-
-        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
-
-
-        <mybatis-flex.version>1.6.4</mybatis-flex.version>
-
-        <mybatis-plus.version>3.5.3.2</mybatis-plus.version>
-        <mybatis-plus-boot-starter.version>3.0.2</mybatis-plus-boot-starter.version>
-        <mybatis.version>3.5.13</mybatis.version>
-
-        <!-- alibaba -->
-        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>
-        <sentinel.version>1.8.6</sentinel.version>
-        <!--        <seata.version>1.6.1</seata.version>-->
-        <seata.version>1.7.0</seata.version>
-        <nacos.client.version>2.2.1</nacos.client.version>
-        <nacos.config.version>2.0.4</nacos.config.version>
-        <!--<dubbo.version>3.1.0</dubbo.version>-->
-        <dubbo.version>3.2.5</dubbo.version>
-        <druid.version>1.2.19</druid.version>
-        <spring.context.support.version>1.0.11</spring.context.support.version>
-
-        <fastjson.version>2.0.40</fastjson.version>
-        <!--<fastjson.version>1.2.83</fastjson.version>-->
-        <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.34</fastjson2.version>
-        <!-- alibaba end-->
-
-
-        <p6spy.version>3.9.1</p6spy.version>
-
-
-        <dynamic-ds.version>4.1.3</dynamic-ds.version>
-        <velocity.version>2.3</velocity.version>
-
-        <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
-
-        <swagger.core.version>2.2.14</swagger.core.version>
-        <springdoc.version>1.7.0</springdoc.version>
-        <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
-        <poi.version>5.2.3</poi.version>
-        <easyexcel.version>3.3.2</easyexcel.version>
-        <redisson.version>3.23.4</redisson.version>
-        <lock4j.version>2.2.5</lock4j.version>
-
-
-        <xxl-job.version>2.4.0</xxl-job.version>
-        <powerjob.version>4.3.6</powerjob.version>
-
-        <!--  <lombok.version>1.18.24</lombok.version>-->
-        <logstash.version>7.3</logstash.version>
-        <elasticsearch.version>7.14.0</elasticsearch.version>
-        <!--
-                <elasticsearch.version>7.14.0</elasticsearch.version>
-        -->
-        <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>32.1.2-jre</guava.version>
-
-        <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.543</aws-java-sdk-s3.version>
-        <okhttp.version>4.11.0</okhttp.version>
-        <!-- SMS 配置 -->
-        <aliyun.sms.version>2.0.23</aliyun.sms.version>
-        <tencent.sms.version>3.1.744</tencent.sms.version>
-
-        <sa-token.version>1.35.0.RC</sa-token.version>
-
-        <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
-        <easy-es.version>1.1.1</easy-es.version>
-
-        <hutool.version>5.8.21</hutool.version>
-
-        <lombok.version>1.18.28</lombok.version>
-
-        <snakeyaml.version>2.0</snakeyaml.version>
-        <jakarta.mail.version>2.0.1</jakarta.mail.version>
-
-
-        <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
-        <!--候选项目-->
-        <sms4j.version>2.2.0</sms4j.version>
-        <jpay.version>2.9.8</jpay.version>
-
-        <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
-        <hibernate.version>6.3.0.Final</hibernate.version>
-        <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
-        <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
-        <native-build-tools-plugin.version>0.9.21</native-build-tools-plugin.version>
-
-
-        <mgl-ip2region.version>1.0</mgl-ip2region.version>
-
-
-        <springdoc.version>2.1.0</springdoc.version>
-        <therapi-javadoc.version>0.15.0</therapi-javadoc.version>
-        <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
-        <mapstruct-plus.version>1.3.5</mapstruct-plus.version>
-        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>
-        <bouncycastle.version>1.72</bouncycastle.version>
-        <justauth.version>1.16.5</justauth.version>
-        <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.517</aws-java-sdk-s3.version>
-
-        <postgresql.version>42.6.0</postgresql.version>
-
-        <oracle-jdbc.version>23.2.0.0</oracle-jdbc.version>
-        <oracle-jdbc10.version>23.2.0.0</oracle-jdbc10.version>
-        <mssql-jdbc.version>12.4.1.jre11</mssql-jdbc.version>
     </properties>
 
     <build>
@@ -232,6 +213,169 @@
                         </delimiters>
                         <useDefaultDelimiters>false</useDefaultDelimiters>
                     </configuration>
+                </plugin>
+                <plugin>
+                    <!-- 版本管理插件-->
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>flatten-maven-plugin</artifactId>
+                    <version>${flatten-maven-plugin.version}</version>
+                </plugin>
+                <!--<plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-jar-plugin</artifactId>
+                    <version>${maven.jar.plugin.vserion}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>${maven.compiler.plugin.vserion}</version>
+                </plugin>-->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-javadoc-plugin</artifactId>
+                    <version>${maven-javadoc-plugin.vserion}</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-failsafe-plugin</artifactId>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>integration-test</goal>
+                                <goal>verify</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                    <configuration>
+                        <classesDirectory>${project.build.outputDirectory}</classesDirectory>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-jar-plugin</artifactId>
+                    <version>${maven-jar-plugin.vserion}</version>
+                    <configuration>
+                        <archive>
+                            <addMavenDescriptor>false</addMavenDescriptor>
+                            <manifest>
+                                <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+                            </manifest>
+                        </archive>
+                        <excludes>
+                            <exclude>application.properties</exclude>
+                            <exclude>templates</exclude>
+                            <exclude>static</exclude>
+                            <exclude>*.yml</exclude>
+                            <exclude>*.xml</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-war-plugin</artifactId>
+                    <configuration>
+                        <archive>
+                            <manifest>
+                                <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+                            </manifest>
+                        </archive>
+                        <!--<excludes>
+                            <exclude>application.properties</exclude>
+                            <exclude>templates</exclude>
+                            <exclude>static</exclude>
+                            <exclude>*.yml</exclude>
+                            <exclude>*.xml</exclude>
+                        </excludes>-->
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-resources-plugin</artifactId>
+                    <configuration>
+                        <propertiesEncoding>${project.build.sourceEncoding}</propertiesEncoding>
+                        <delimiters>
+                            <delimiter>${resource.delimiter}</delimiter>
+                        </delimiters>
+                        <useDefaultDelimiters>false</useDefaultDelimiters>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.graalvm.buildtools</groupId>
+                    <artifactId>native-maven-plugin</artifactId>
+                    <extensions>true</extensions>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>${maven-compiler-plugin.vserion}</version>
+                    <configuration>
+                        <source>${java.version}</source>
+                        <target>${java.version}</target>
+                        <encoding>${project.build.sourceEncoding}</encoding>
+                        <annotationProcessorPaths>
+                            <path>
+                                <groupId>com.github.therapi</groupId>
+                                <artifactId>therapi-runtime-javadoc-scribe</artifactId>
+                                <version>0.15.0</version>
+                            </path>
+                            <path>
+                                <groupId>org.projectlombok</groupId>
+                                <artifactId>lombok</artifactId>
+                                <version>${lombok.version}</version>
+                            </path>
+                            <path>
+                                <groupId>org.springframework.boot</groupId>
+                                <artifactId>spring-boot-configuration-processor</artifactId>
+                                <version>${spring-boot.version}</version>
+                            </path>
+                        </annotationProcessorPaths>
+                        <parameters>true</parameters>
+                        <excludes>
+                            <exclude>application.properties</exclude>
+                            <exclude>templates</exclude>
+                            <exclude>static</exclude>
+                            <exclude>*.yml</exclude>
+                            <exclude>*.xml</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+                <plugin>
+                    <groupId>org.jetbrains.kotlin</groupId>
+                    <artifactId>kotlin-maven-plugin</artifactId>
+                    <version>${kotlin.version}</version>
+                    <configuration>
+                        <jvmTarget>${java.version}</jvmTarget>
+                        <javaParameters>true</javaParameters>
+                        <args>
+                            <arg>-Xjsr305=strict</arg>
+                        </args>
+                        <compilerPlugins>
+                            <plugin>spring</plugin>
+                        </compilerPlugins>
+                    </configuration>
+                    <dependencies>
+                        <dependency>
+                            <groupId>org.jetbrains.kotlin</groupId>
+                            <artifactId>kotlin-maven-allopen</artifactId>
+                            <version>${kotlin.version}</version>
+                        </dependency>
+                    </dependencies>
+                    <executions>
+                        <execution>
+                            <id>compile</id>
+                            <phase>compile</phase>
+                            <goals>
+                                <goal>compile</goal>
+                            </goals>
+                        </execution>
+                        <execution>
+                            <id>test-compile</id>
+                            <phase>test-compile</phase>
+                            <goals>
+                                <goal>test-compile</goal>
+                            </goals>
+                        </execution>
+                    </executions>
                 </plugin>
             </plugins>
         </pluginManagement>
@@ -336,17 +480,6 @@
                 <groupId>org.apache.poi</groupId>
                 <artifactId>poi-ooxml</artifactId>
                 <version>${poi.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>com.alibaba</groupId>
-                <artifactId>easyexcel</artifactId>
-                <version>${easyexcel.version}</version>
-                <exclusions>
-                    <exclusion>
-                        <groupId>org.apache.poi</groupId>
-                        <artifactId>poi-ooxml-schemas</artifactId>
-                    </exclusion>
-                </exclusions>
             </dependency>
 
             <!-- velocity代码生成使用模板 -->
@@ -466,12 +599,6 @@
                 <version>${powerjob.version}</version>
             </dependency>
 
-            <dependency>
-                <groupId>com.alibaba</groupId>
-                <artifactId>transmittable-thread-local</artifactId>
-                <version>${alibaba-ttl.version}</version>
-            </dependency>
-
             <!-- 临时修复 snakeyaml 漏洞 -->
             <dependency>
                 <groupId>org.yaml</groupId>
@@ -506,6 +633,100 @@
                 <groupId>com.microsoft.sqlserver</groupId>
                 <artifactId>mssql-jdbc</artifactId>
                 <version>${mssql-jdbc.version}</version>
+            </dependency>
+
+            <!-- SpringCloud 微服务 -->
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-dependencies</artifactId>
+                <version>${spring-cloud.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>io.swagger.core.v3</groupId>
+                <artifactId>swagger-annotations</artifactId>
+                <version>${swagger.core.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+                <version>${springdoc-cloud.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-webmvc-core</artifactId>
+                <version>${springdoc.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-javadoc</artifactId>
+                <version>${springdoc.version}</version>
+            </dependency>
+
+            <!-- logstash -->
+            <dependency>
+                <groupId>net.logstash.logback</groupId>
+                <artifactId>logstash-logback-encoder</artifactId>
+                <version>${logstash.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>cn.easy-es</groupId>
+                <artifactId>easy-es-boot-starter</artifactId>
+                <version>${easy-es.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.elasticsearch</groupId>
+                <artifactId>elasticsearch</artifactId>
+                <version>${elasticsearch.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.elasticsearch.client</groupId>
+                <artifactId>elasticsearch-rest-high-level-client</artifactId>
+                <version>${elasticsearch.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.tencentcloudapi</groupId>
+                <artifactId>tencentcloud-sdk-java</artifactId>
+                <version>${tencent.sms.version}</version>
+            </dependency>
+
+            <!-- 统一 guava 版本 解决隐式漏洞问题 -->
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>${guava.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>javax.xml.bind</groupId>
+                <artifactId>jaxb-api</artifactId>
+                <version>${jaxb-api.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>jakarta.servlet</groupId>
+                <artifactId>jakarta.servlet-api</artifactId>
+                <version>${jakarta.servlet-api.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.sun.mail</groupId>
+                <artifactId>jakarta.mail</artifactId>
+                <version>${jakarta.mail.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>javax.servlet</groupId>
+                <artifactId>javax.servlet-api</artifactId>
+                <version>4.0.1</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
