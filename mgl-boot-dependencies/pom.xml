@@ -31,7 +31,10 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.1.3</revision>
+        <revision>3.1.4</revision>
+        <spring-boot.version>3.1.4</spring-boot.version>
+        <spring-cloud.version>2022.0.4</spring-cloud.version>
+
         <java.version>17</java.version>
         <kotlin.version>1.9.0</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
@@ -40,8 +43,6 @@
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
-        <spring-cloud.version>2022.0.4</spring-cloud.version>
-        <spring-boot.version>3.1.3</spring-boot.version>
 
         <spring-boot-admin.version>3.1.6</spring-boot-admin.version>
 
@@ -93,7 +94,7 @@
 
         <hutool.version>5.8.21</hutool.version>
 
-        <lombok.version>1.18.28</lombok.version>
+
 
         <snakeyaml.version>2.0</snakeyaml.version>
         <jakarta.mail.version>2.0.1</jakarta.mail.version>
@@ -111,14 +112,13 @@
         <native-build-tools-plugin.version>0.9.21</native-build-tools-plugin.version>
 
 
-        <mgl-ip2region.version>1.0</mgl-ip2region.version>
-
-
-        <springdoc.version>2.1.0</springdoc.version>
+        <springdoc-starter.version>2.2.0</springdoc-starter.version>
         <therapi-javadoc.version>0.15.0</therapi-javadoc.version>
 
         <mapstruct-plus.version>1.3.5</mapstruct-plus.version>
+        <lombok.version>1.18.28</lombok.version>
         <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>
+
         <bouncycastle.version>1.72</bouncycastle.version>
         <justauth.version>1.16.5</justauth.version>
         <!-- OSS 配置 -->
@@ -453,7 +453,7 @@
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
-                <version>${springdoc.version}</version>
+                <version>${springdoc-starter.version}</version>
             </dependency>
 
             <dependency>
@@ -593,6 +593,11 @@
             <dependency>
                 <groupId>tech.powerjob</groupId>
                 <artifactId>powerjob-official-processors</artifactId>
+                <version>${powerjob.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>tech.powerjob</groupId>
+                <artifactId>powerjob-server-starter</artifactId>
                 <version>${powerjob.version}</version>
             </dependency>
 
