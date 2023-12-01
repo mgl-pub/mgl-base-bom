@@ -31,12 +31,12 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.1.6</revision>
-        <spring-boot.version>3.1.6</spring-boot.version>
-        <mgl-boot.version>3.1.6</mgl-boot.version>
+        <revision>3.2.0</revision>
+        <spring-boot.version>3.2.0</spring-boot.version>
+        <mgl-boot.version>3.2.0</mgl-boot.version>
         <spring-cloud.version>2022.0.4</spring-cloud.version>
 
-        <java.version>17</java.version>
+        <java.version>21</java.version>
         <kotlin.version>1.9.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
@@ -45,28 +45,31 @@
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
 
-        <spring-boot-admin.version>3.1.6</spring-boot-admin.version>
+        <spring-boot-admin.version>3.1.8</spring-boot-admin.version>
 
         <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
 
 
-        <mybatis-flex.version>1.6.4</mybatis-flex.version>
+        <mybatis-flex.version>1.7.5</mybatis-flex.version>
 
-        <mybatis-plus.version>3.5.3.2</mybatis-plus.version>
-        <mybatis-plus-boot-starter.version>3.0.2</mybatis-plus-boot-starter.version>
-        <mybatis.version>3.5.13</mybatis.version>
+        <mybatis-plus.version>3.5.4.1</mybatis-plus.version>
+        <mybatis-plus-boot-starter.version>3.0.3</mybatis-plus-boot-starter.version>
+        <mybatis.version>3.5.14</mybatis.version>
 
         <p6spy.version>3.9.1</p6spy.version>
-        <dynamic-ds.version>4.1.3</dynamic-ds.version>
+        <dynamic-ds.version>4.2.0</dynamic-ds.version>
         <velocity.version>2.3</velocity.version>
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.14</swagger.core.version>
+        <swagger.core.version>2.2.19</swagger.core.version>
         <springdoc.version>1.7.0</springdoc.version>
-        <springdoc-cloud.version>2.1.0</springdoc-cloud.version>
-        <poi.version>5.2.3</poi.version>
-        <redisson.version>3.23.4</redisson.version>
+        <springdoc-cloud.version>2.2.0</springdoc-cloud.version>
+        <springdoc-starter.version>2.2.0</springdoc-starter.version>
+
+
+        <poi.version>5.2.5</poi.version>
+        <redisson.version>3.24.3</redisson.version>
         <lock4j.version>2.2.5</lock4j.version>
 
 
@@ -74,62 +77,58 @@
         <powerjob.version>4.3.6</powerjob.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
-        <logstash.version>7.3</logstash.version>
-        <elasticsearch.version>7.14.0</elasticsearch.version>
+        <logstash.version>7.4</logstash.version>
+        <elasticsearch.version>8.11.1</elasticsearch.version>
+        <elasticsearch-rest-high.version>7.17.15</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>32.1.2-jre</guava.version>
+        <guava.version>32.1.3-jre</guava.version>
 
         <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.543</aws-java-sdk-s3.version>
-        <okhttp.version>4.11.0</okhttp.version>
+        <aws-java-sdk-s3.version>1.12.603</aws-java-sdk-s3.version>
+        <okhttp.version>5.0.0-alpha.11</okhttp.version>
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
 
-        <sa-token.version>1.35.0.RC</sa-token.version>
+        <sa-token.version>1.37.0</sa-token.version>
 
         <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
-        <easy-es.version>1.1.1</easy-es.version>
+        <easy-es.version>2.0.0-beta4</easy-es.version>
 
-        <hutool.version>5.8.21</hutool.version>
+        <hutool.version>5.8.23</hutool.version>
 
 
 
-        <snakeyaml.version>2.0</snakeyaml.version>
+        <snakeyaml.version>2.2</snakeyaml.version>
         <jakarta.mail.version>2.0.1</jakarta.mail.version>
 
 
-        <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
+        <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
         <!--候选项目-->
         <sms4j.version>2.2.0</sms4j.version>
         <jpay.version>2.9.8</jpay.version>
 
 
-        <hibernate.version>6.3.0.Final</hibernate.version>
+        <hibernate.version>6.4.0.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
         <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
-        <native-build-tools-plugin.version>0.9.21</native-build-tools-plugin.version>
 
-
-        <springdoc-starter.version>2.2.0</springdoc-starter.version>
         <therapi-javadoc.version>0.15.0</therapi-javadoc.version>
 
         <mapstruct-plus.version>1.3.5</mapstruct-plus.version>
-        <lombok.version>1.18.28</lombok.version>
+        <lombok.version>1.18.30</lombok.version>
         <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>
 
-        <bouncycastle.version>1.72</bouncycastle.version>
+        <bouncycastle.version>1.77</bouncycastle.version>
         <justauth.version>1.16.5</justauth.version>
-        <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.517</aws-java-sdk-s3.version>
 
-        <postgresql.version>42.6.0</postgresql.version>
+        <postgresql.version>42.7.0</postgresql.version>
 
-        <oracle-jdbc.version>23.2.0.0</oracle-jdbc.version>
-        <oracle-jdbc10.version>23.2.0.0</oracle-jdbc10.version>
-        <mssql-jdbc.version>12.4.1.jre11</mssql-jdbc.version>
+        <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
+        <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
+        <mssql-jdbc.version>12.5.0.jre11-preview</mssql-jdbc.version>
 
 
         <!-- 一些插件版本 -->
@@ -615,6 +614,11 @@
                 <artifactId>bcprov-jdk15to18</artifactId>
                 <version>${bouncycastle.version}</version>
             </dependency>
+            <dependency>
+                <groupId>org.bouncycastle</groupId>
+                <artifactId>bcprov-jdk18on</artifactId>
+                <version>${bouncycastle.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.postgresql</groupId>
@@ -692,7 +696,7 @@
             <dependency>
                 <groupId>org.elasticsearch.client</groupId>
                 <artifactId>elasticsearch-rest-high-level-client</artifactId>
-                <version>${elasticsearch.version}</version>
+                <version>${elasticsearch-rest-high.version}</version>
             </dependency>
 
             <dependency>

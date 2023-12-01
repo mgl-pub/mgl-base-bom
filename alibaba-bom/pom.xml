@@ -20,10 +20,10 @@
     </description>
 
     <properties>
-        <revision>3.1.6</revision>
+        <revision>3.2.0</revision>
         <project.encode>UTF-8</project.encode>
-        <java.version>17</java.version>
-        <kotlin.version>1.9.0</kotlin.version>
+        <java.version>21</java.version>
+        <kotlin.version>1.9.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -31,29 +31,26 @@
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
         <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>
-        <dubbo.version>3.2.5</dubbo.version>
+        <dubbo.version>3.3.0-beta.1</dubbo.version>
 
-        <druid.version>1.2.19</druid.version>
+        <druid.version>1.2.20</druid.version>
 
         <!-- alibaba -->
-        <sentinel.version>1.8.6</sentinel.version>
+        <sentinel.version>2.0.0-alpha</sentinel.version>
         <!--        <seata.version>1.6.1</seata.version>-->
-        <seata.version>1.7.0</seata.version>
+        <seata.version>2.0.0</seata.version>
         <nacos.client.version>2.2.1</nacos.client.version>
         <nacos.config.version>2.0.4</nacos.config.version>
         <!--<dubbo.version>3.1.0</dubbo.version>-->
 
-        <fastjson.version>2.0.40</fastjson.version>
+        <fastjson.version>2.0.42</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.40</fastjson2.version>
+        <fastjson2.version>2.0.42</fastjson2.version>
 
         <easyexcel.version>3.3.2</easyexcel.version>
 
         <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
-        <seata.version>1.7.0</seata.version>
-        <nacos.client.version>2.2.1</nacos.client.version>
-        <nacos.config.version>2.0.4</nacos.config.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
         <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
         <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
