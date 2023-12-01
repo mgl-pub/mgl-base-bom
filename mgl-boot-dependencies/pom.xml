@@ -31,13 +31,13 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.1.4</revision>
-        <spring-boot.version>3.1.4</spring-boot.version>
-        <mgl-boot.version>3.1.4</mgl-boot.version>
+        <revision>3.1.6</revision>
+        <spring-boot.version>3.1.6</spring-boot.version>
+        <mgl-boot.version>3.1.6</mgl-boot.version>
         <spring-cloud.version>2022.0.4</spring-cloud.version>
 
         <java.version>17</java.version>
-        <kotlin.version>1.9.0</kotlin.version>
+        <kotlin.version>1.9.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -733,4 +733,16 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+
+    <distributionManagement>
+        <repository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2</url>
+        </repository>
+        <snapshotRepository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+        <downloadUrl>https://s01.oss.sonatype.org/content/groups/public</downloadUrl>
+    </distributionManagement>
 </project>

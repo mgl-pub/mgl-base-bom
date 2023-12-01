@@ -31,7 +31,7 @@
     </description>
 
     <properties>
-        <revision>3.1.4</revision>
+        <revision>3.1.6</revision>
         <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -95,8 +95,6 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
-    <distributionManagement>
-    </distributionManagement>
     <build>
         <plugins>
             <plugin>
@@ -129,4 +127,18 @@
             </plugin>
         </plugins>
     </build>
+
+    <distributionManagement>
+        <repository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2</url>
+        </repository>
+        <snapshotRepository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+        <downloadUrl>https://s01.oss.sonatype.org/content/groups/public</downloadUrl>
+    </distributionManagement>
 </project>
+
+
