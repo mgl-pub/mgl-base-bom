@@ -106,8 +106,7 @@
 
 
         <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
-        <!--候选项目-->
-        <sms4j.version>2.2.0</sms4j.version>
+        <sms4j.version>3.0.4</sms4j.version>
         <jpay.version>2.9.8</jpay.version>
 
 
@@ -535,6 +534,12 @@
                 <version>${mybatis-plus.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>org.mybatis</groupId>
+                <artifactId>mybatis-spring</artifactId>
+                <version>${mybatis-plus-boot-starter.version}</version>
+            </dependency>
+
             <!-- sql性能分析插件 -->
             <dependency>
                 <groupId>p6spy</groupId>
@@ -553,6 +558,7 @@
                 <artifactId>aws-java-sdk-s3</artifactId>
                 <version>${aws-java-sdk-s3.version}</version>
             </dependency>
+
             <!--短信sms4j-->
             <dependency>
                 <groupId>org.dromara.sms4j</groupId>
