@@ -43,12 +43,12 @@
         <nacos.config.version>2.0.4</nacos.config.version>
         <!--<dubbo.version>3.1.0</dubbo.version>-->
 
-        <fastjson.version>2.0.42</fastjson.version>
+        <fastjson.version>2.0.43</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.42</fastjson2.version>
+        <fastjson2.version>2.0.43</fastjson2.version>
 
-        <easyexcel.version>3.3.2</easyexcel.version>
+        <easyexcel.version>3.3.3</easyexcel.version>
 
         <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
