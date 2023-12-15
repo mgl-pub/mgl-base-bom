@@ -45,7 +45,7 @@
         <mgl-templates.version>3.0</mgl-templates.version>
         <mgl-res.version>3.0</mgl-res.version>
         <!-- vnchina-utils.version -->
-        <mgl-utils.version>5.0.0</mgl-utils.version>
+        <mgl-utils.version>5.5.2</mgl-utils.version>
         <mgl-ip2region.version>1.0</mgl-ip2region.version>
     </properties>
 
