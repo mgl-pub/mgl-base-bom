@@ -89,7 +89,7 @@
 
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.603</aws-java-sdk-s3.version>
-        <okhttp.version>5.0.0-alpha.11</okhttp.version>
+        <okhttp.version>4.11.0</okhttp.version>
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
 
