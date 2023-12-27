@@ -31,7 +31,7 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.2.1</revision>
+        <revision>3.2.1.0</revision>
         <spring-boot.version>3.2.1</spring-boot.version>
         <mgl-boot.version>3.2.1</mgl-boot.version>
         <spring-cloud.version>2023.0.0</spring-cloud.version>
@@ -96,6 +96,8 @@
 
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.626</aws-java-sdk-s3.version>
+        <software.amazon.awssdk.version>2.22.6</software.amazon.awssdk.version>
+
         <okhttp.version>4.11.0</okhttp.version>
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
@@ -449,6 +451,14 @@
                 <groupId>cn.hutool</groupId>
                 <artifactId>hutool-bom</artifactId>
                 <version>${hutool.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>bom</artifactId>
+                <version>${software.amazon.awssdk.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
