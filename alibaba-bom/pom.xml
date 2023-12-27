@@ -46,7 +46,7 @@
         <fastjson.version>2.0.43</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.43</fastjson2.version>
+        <fastjson2.version>2.0.44</fastjson2.version>
 
         <easyexcel.version>3.3.3</easyexcel.version>
 
@@ -242,6 +242,12 @@
             <dependency>
                 <groupId>com.alibaba.fastjson2</groupId>
                 <artifactId>fastjson2</artifactId>
+                <version>${fastjson2.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.alibaba.fastjson2</groupId>
+                <artifactId>fastjson2-extension-spring6</artifactId>
                 <version>${fastjson2.version}</version>
             </dependency>
 

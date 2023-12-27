@@ -43,33 +43,39 @@
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
+        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
+
+
+
+
+        <hibernate.version>6.4.0.Final</hibernate.version>
+        <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
+        <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
+        <mybatis.version>3.5.14</mybatis.version>
 
 
         <spring-boot-admin.version>3.1.8</spring-boot-admin.version>
 
-        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
 
+        <mybatis-flex.version>1.7.6</mybatis-flex.version>
 
-        <mybatis-flex.version>1.7.5</mybatis-flex.version>
-
-        <mybatis-plus.version>3.5.4.1</mybatis-plus.version>
+        <mybatis-plus.version>3.5.5</mybatis-plus.version>
         <mybatis-plus-boot-starter.version>3.0.3</mybatis-plus-boot-starter.version>
-        <mybatis.version>3.5.14</mybatis.version>
+
 
         <p6spy.version>3.9.1</p6spy.version>
-        <dynamic-ds.version>4.2.0</dynamic-ds.version>
+        <dynamic-datasource.version>4.2.0</dynamic-datasource.version>
         <velocity.version>2.3</velocity.version>
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.19</swagger.core.version>
+        <swagger.core.version>2.2.20</swagger.core.version>
         <springdoc.version>1.7.0</springdoc.version>
-        <springdoc-cloud.version>2.2.0</springdoc-cloud.version>
-        <springdoc-starter.version>2.2.0</springdoc-starter.version>
+        <springdoc-starter.version>2.3.0</springdoc-starter.version>
 
 
         <poi.version>5.2.5</poi.version>
-        <redisson.version>3.24.3</redisson.version>
+        <redisson.version>3.25.2</redisson.version>
         <lock4j.version>2.2.5</lock4j.version>
 
 
@@ -78,17 +84,17 @@
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
-        <elasticsearch.version>8.11.1</elasticsearch.version>
-        <elasticsearch-rest-high.version>7.17.15</elasticsearch-rest-high.version>
+        <elasticsearch.version>8.11.3</elasticsearch.version>
+        <elasticsearch-rest-high.version>7.17.16</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>32.1.3-jre</guava.version>
+        <guava.version>33.0.0-jre</guava.version>
         <protobuf-java.version>3.25.1</protobuf-java.version>
 
         <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.603</aws-java-sdk-s3.version>
+        <aws-java-sdk-s3.version>1.12.626</aws-java-sdk-s3.version>
         <okhttp.version>4.11.0</okhttp.version>
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
@@ -98,7 +104,7 @@
         <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
         <easy-es.version>2.0.0-beta4</easy-es.version>
 
-        <hutool.version>5.8.23</hutool.version>
+        <hutool.version>5.8.24</hutool.version>
 
 
 
@@ -107,24 +113,21 @@
 
 
         <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
+        <javax.servlet-api.version>4.0.1</javax.servlet-api.version>
+
         <sms4j.version>3.0.4</sms4j.version>
-        <jpay.version>2.9.8</jpay.version>
+        <jpay.version>2.9.10-17</jpay.version>
 
-
-        <hibernate.version>6.4.0.Final</hibernate.version>
-        <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
-        <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
-
-        <therapi-javadoc.version>0.15.0</therapi-javadoc.version>
+        <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
         <mapstruct-plus.version>1.3.5</mapstruct-plus.version>
         <lombok.version>1.18.30</lombok.version>
-        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>
+<!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <bouncycastle.version>1.77</bouncycastle.version>
-        <justauth.version>1.16.5</justauth.version>
+        <justauth.version>1.16.6</justauth.version>
 
-        <postgresql.version>42.7.0</postgresql.version>
+        <postgresql.version>42.7.1</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
@@ -132,27 +135,24 @@
 
 
         <!-- 一些插件版本 -->
-        <maven-compiler-plugin.vserion>3.10.1</maven-compiler-plugin.vserion>
+        <maven-compiler-plugin.vserion>3.12.1</maven-compiler-plugin.vserion>
         <maven-jar-plugin.vserion>3.3.0</maven-jar-plugin.vserion>
-        <maven-javadoc-plugin.vserion>3.4.1</maven-javadoc-plugin.vserion>
+        <maven-war-plugin.version>3.4.0</maven-war-plugin.version>
+        <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
         <maven-antrun-plugin.version>3.1.0</maven-antrun-plugin.version>
-        <maven-assembly-plugin.version>3.4.2</maven-assembly-plugin.version>
-        <maven-clean-plugin.version>3.2.0</maven-clean-plugin.version>
-        <maven-compiler-plugin.version>3.10.1</maven-compiler-plugin.version>
-        <maven-dependency-plugin.version>3.3.0</maven-dependency-plugin.version>
-        <maven-deploy-plugin.version>3.0.0</maven-deploy-plugin.version>
-        <maven-enforcer-plugin.version>3.1.0</maven-enforcer-plugin.version>
-        <maven-failsafe-plugin.version>2.22.2</maven-failsafe-plugin.version>
-        <maven-help-plugin.version>3.3.0</maven-help-plugin.version>
-        <maven-install-plugin.version>3.0.1</maven-install-plugin.version>
-        <maven-invoker-plugin.version>3.3.0</maven-invoker-plugin.version>
-        <maven-jar-plugin.version>3.3.0</maven-jar-plugin.version>
-        <maven-javadoc-plugin.version>3.4.1</maven-javadoc-plugin.version>
+        <maven-assembly-plugin.version>3.6.0</maven-assembly-plugin.version>
+        <maven-clean-plugin.version>3.3.2</maven-clean-plugin.version>
+        <maven-dependency-plugin.version>3.6.1</maven-dependency-plugin.version>
+        <maven-deploy-plugin.version>3.1.1</maven-deploy-plugin.version>
+        <maven-enforcer-plugin.version>3.4.1</maven-enforcer-plugin.version>
+        <maven-failsafe-plugin.version>3.2.3</maven-failsafe-plugin.version>
+        <maven-help-plugin.version>3.4.0</maven-help-plugin.version>
+        <maven-install-plugin.version>3.1.1</maven-install-plugin.version>
+        <maven-invoker-plugin.version>3.6.0</maven-invoker-plugin.version>
         <maven-resources-plugin.version>3.3.1</maven-resources-plugin.version>
-        <maven-shade-plugin.version>3.4.1</maven-shade-plugin.version>
-        <maven-source-plugin.version>3.2.1</maven-source-plugin.version>
-        <maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
-        <maven-war-plugin.version>3.3.2</maven-war-plugin.version>
+        <maven-shade-plugin.version>3.5.1</maven-shade-plugin.version>
+        <maven-source-plugin.version>3.3.0</maven-source-plugin.version>
+        <maven-surefire-plugin.version>3.2.3</maven-surefire-plugin.version>
     </properties>
 
     <build>
@@ -451,15 +451,9 @@
             </dependency>
 
             <dependency>
-                <groupId>org.springdoc</groupId>
-                <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
-                <version>${springdoc-starter.version}</version>
-            </dependency>
-
-            <dependency>
                 <groupId>com.github.therapi</groupId>
                 <artifactId>therapi-runtime-javadoc</artifactId>
-                <version>${therapi-javadoc.version}</version>
+                <version>${therapi-runtime-javadoc.version}</version>
             </dependency>
 
             <dependency>
@@ -514,7 +508,7 @@
             <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>dynamic-datasource-spring-boot3-starter</artifactId>
-                <version>${dynamic-ds.version}</version>
+                <version>${dynamic-datasource.version}</version>
             </dependency>
 
             <dependency>
@@ -608,7 +602,6 @@
                 <version>${powerjob.version}</version>
             </dependency>
 
-            <!-- 临时修复 snakeyaml 漏洞 -->
             <dependency>
                 <groupId>org.yaml</groupId>
                 <artifactId>snakeyaml</artifactId>
@@ -667,7 +660,13 @@
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-                <version>${springdoc-cloud.version}</version>
+                <version>${springdoc-starter.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
+                <version>${springdoc-starter.version}</version>
             </dependency>
 
             <dependency>
@@ -740,7 +739,7 @@
             <dependency>
                 <groupId>javax.servlet</groupId>
                 <artifactId>javax.servlet-api</artifactId>
-                <version>4.0.1</version>
+                <version>${javax.servlet-api.version}</version>
             </dependency>
 
             <dependency>
