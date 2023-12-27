@@ -55,6 +55,8 @@
         <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
         <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
 
+        <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
+
         <spring.context.support.version>1.0.11</spring.context.support.version>
     </properties>
     <url>https://mgl.tech</url>
@@ -329,6 +331,20 @@
                     <flattenMode>resolveCiFriendliesOnly</flattenMode>
                     <!-- See usage on maven site from link above for details -->
                 </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-gpg-plugin</artifactId>
+                <version>${maven-gpg-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>sign-artifacts</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                    </execution>
+                </executions>
             </plugin>
         </plugins>
     </build>
