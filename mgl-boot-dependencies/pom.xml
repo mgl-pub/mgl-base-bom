@@ -136,6 +136,9 @@
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
         <mssql-jdbc.version>12.5.0.jre11-preview</mssql-jdbc.version>
 
+        <pagehelper.version>6.1.0</pagehelper.version>
+        <pagehelper-spring-boot-starter-.version>2.1.0</pagehelper-spring-boot-starter-.version>
+
 
         <!-- 一些插件版本 -->
         <maven-compiler-plugin.vserion>3.12.1</maven-compiler-plugin.vserion>
@@ -779,6 +782,20 @@
                 <artifactId>protobuf-java-util</artifactId>
                 <version>${protobuf-java.version}</version>
             </dependency>
+
+
+            <dependency>
+                <groupId>com.github.pagehelper</groupId>
+                <artifactId>pagehelper-spring-boot-starter</artifactId>
+                <version>${pagehelper-spring-boot-starter-.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.github.pagehelper</groupId>
+                <artifactId>pagehelper</artifactId>
+                <version>${pagehelper.version}</version>
+            </dependency>
+
         </dependencies>
     </dependencyManagement>
     <distributionManagement>
