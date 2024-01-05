@@ -56,7 +56,7 @@
         <spring-boot-admin.version>3.1.8</spring-boot-admin.version>
 
 
-        <mybatis-flex.version>1.7.6</mybatis-flex.version>
+        <mybatis-flex.version>1.7.7</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.5</mybatis-plus.version>
         <mybatis-plus-boot-starter.version>3.0.3</mybatis-plus-boot-starter.version>
