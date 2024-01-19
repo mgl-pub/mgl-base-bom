@@ -47,10 +47,12 @@
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
 
 
-        <hibernate.version>6.4.0.Final</hibernate.version>
+        <hibernate.version>6.4.2.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
         <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
         <mybatis.version>3.5.14</mybatis.version>
+
+        <mysql.version>8.3.0</mysql.version>
 
 
         <spring-boot-admin.version>3.1.8</spring-boot-admin.version>
@@ -818,6 +820,18 @@
                 <groupId>com.github.pagehelper</groupId>
                 <artifactId>pagehelper</artifactId>
                 <version>${pagehelper.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.mysql</groupId>
+                <artifactId>mysql-connector-j</artifactId>
+                <version>${mysql.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.hibernate.validator</groupId>
+                <artifactId>hibernate-validator</artifactId>
+                <version>${hibernate-validator.version}</version>
             </dependency>
 
         </dependencies>
