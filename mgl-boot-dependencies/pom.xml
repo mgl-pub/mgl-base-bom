@@ -43,29 +43,30 @@
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
-        <flatten-maven-plugin.version>1.5.0</flatten-maven-plugin.version>
+        <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
 
+        <spring-boot-admin.version>3.2.2</spring-boot-admin.version>
 
-        <hibernate.version>6.4.2.Final</hibernate.version>
+        <hibernate.version>6.4.4.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
         <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
-        <mybatis.version>3.5.14</mybatis.version>
 
         <mysql.version>8.3.0</mysql.version>
 
+        <mybatis.version>3.5.15</mybatis.version>
 
-        <spring-boot-admin.version>3.1.8</spring-boot-admin.version>
+        <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-
-        <mybatis-flex.version>1.7.7</mybatis-flex.version>
+        <mybatis-flex.version>1.7.9</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.5</mybatis-plus.version>
-        <mybatis-plus-boot-starter.version>3.0.3</mybatis-plus-boot-starter.version>
 
 
         <p6spy.version>3.9.1</p6spy.version>
+
         <dynamic-datasource.version>4.3.0</dynamic-datasource.version>
+
         <velocity.version>2.3</velocity.version>
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
@@ -92,11 +93,12 @@
         -->
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
         <guava.version>33.0.0-jre</guava.version>
-        <protobuf-java.version>3.25.1</protobuf-java.version>
+        <protobuf-java.version>4.26.0-RC2</protobuf-java.version>
 
         <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.626</aws-java-sdk-s3.version>
-        <software.amazon.awssdk.version>2.22.6</software.amazon.awssdk.version>
+        <aws-java-sdk-s3.version>1.12.661</aws-java-sdk-s3.version>
+
+        <software.amazon.awssdk.version>2.24.5</software.amazon.awssdk.version>
 
         <okhttp.version>4.12.0</okhttp.version>
         <!-- SMS 配置 -->
@@ -129,6 +131,7 @@
 
         <bouncycastle.version>1.77</bouncycastle.version>
         <justauth.version>1.16.6</justauth.version>
+        <justauth-spring-boot-starter.version>1.3.2</justauth-spring-boot-starter.version>
 
         <postgresql.version>42.7.1</postgresql.version>
 
@@ -484,6 +487,12 @@
             </dependency>
 
             <dependency>
+                <groupId>com.xkcoding</groupId>
+                <artifactId>justauth-spring-boot-starter</artifactId>
+                <version>${justauth-spring-boot-starter.version}</version>
+            </dependency>
+
+            <dependency>
                 <groupId>io.github.linpeilie</groupId>
                 <artifactId>mapstruct-plus-spring-boot-starter</artifactId>
                 <version>${mapstruct-plus.version}</version>
@@ -566,6 +575,19 @@
                 <version>${sa-token.version}</version>
             </dependency>
 
+
+            <dependency>
+                <groupId>org.mybatis.spring.boot</groupId>
+                <artifactId>mybatis-spring-boot-starter</artifactId>
+                <version>${mybatis-boot-starter.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.mybatis</groupId>
+                <artifactId>mybatis-spring</artifactId>
+                <version>${mybatis-boot-starter.version}</version>
+            </dependency>
+
             <!-- dynamic-datasource 多数据源-->
             <dependency>
                 <groupId>com.baomidou</groupId>
@@ -586,12 +608,6 @@
             </dependency>
 
             <dependency>
-                <groupId>org.mybatis.spring.boot</groupId>
-                <artifactId>mybatis-spring-boot-starter</artifactId>
-                <version>${mybatis-plus-boot-starter.version}</version>
-            </dependency>
-
-            <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>mybatis-plus-boot-starter</artifactId>
                 <version>${mybatis-plus.version}</version>
@@ -603,11 +619,6 @@
                 <version>${mybatis-plus.version}</version>
             </dependency>
 
-            <dependency>
-                <groupId>org.mybatis</groupId>
-                <artifactId>mybatis-spring</artifactId>
-                <version>${mybatis-plus-boot-starter.version}</version>
-            </dependency>
 
             <!-- sql性能分析插件 -->
             <dependency>
@@ -803,11 +814,11 @@
                 <version>${elasticsearch-rest-high.version}</version>
             </dependency>
 
-            <dependency>
+<!--            <dependency>
                 <groupId>com.tencentcloudapi</groupId>
                 <artifactId>tencentcloud-sdk-java</artifactId>
                 <version>${tencent.sms.version}</version>
-            </dependency>
+            </dependency>-->
 
             <!-- 统一 guava 版本 解决隐式漏洞问题 -->
             <dependency>
