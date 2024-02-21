@@ -46,6 +46,9 @@
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
 
+        <spring-context-support.version>6.1.4</spring-context-support.version>
+
+
         <spring-boot-admin.version>3.2.2</spring-boot-admin.version>
 
         <hibernate.version>6.4.4.Final</hibernate.version>
@@ -886,6 +889,12 @@
                 <groupId>org.hibernate.validator</groupId>
                 <artifactId>hibernate-validator</artifactId>
                 <version>${hibernate-validator.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springframework</groupId>
+                <artifactId>spring-context-support</artifactId>
+                <version>${spring-context-support.version}</version>
             </dependency>
 
         </dependencies>
