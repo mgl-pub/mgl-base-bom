@@ -1,8 +1,11 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-
-    <groupId>tech.mgl</groupId>
+    <parent>
+        <groupId>tech.mgl</groupId>
+        <artifactId>mgl-maven-base-properties</artifactId>
+        <version>5.5.6</version>
+    </parent>
     <artifactId>mgl-base-bom</artifactId>
     <version>${revision}</version>
     <packaging>pom</packaging>
@@ -47,6 +50,7 @@
         <module>mgl-boot-dependencies</module>
         <module>mgl-base-dependencies</module>
         <module>alibaba-bom</module>
+        <module>mgl-third-bom</module>
     </modules>
 
     <dependencyManagement>
@@ -68,6 +72,13 @@
             <dependency>
                 <groupId>tech.mgl</groupId>
                 <artifactId>alibaba-bom</artifactId>
+                <version>${revision}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-third-bom</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>

@@ -80,12 +80,13 @@
 
 
         <poi.version>5.2.5</poi.version>
-        <redisson.version>3.26.0</redisson.version>
+        <redisson.version>3.27.0</redisson.version>
         <lock4j.version>2.2.7</lock4j.version>
 
 
         <xxl-job.version>2.4.0</xxl-job.version>
         <powerjob.version>4.3.6</powerjob.version>
+        <powerjob-beta.version>5.0.0-beta2</powerjob-beta.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
@@ -143,7 +144,7 @@
         <mssql-jdbc.version>12.5.0.jre11-preview</mssql-jdbc.version>
 
         <pagehelper.version>6.1.0</pagehelper.version>
-        <pagehelper-spring-boot-starter-.version>2.1.0</pagehelper-spring-boot-starter-.version>
+        <pagehelper-spring-boot-starter.version>2.1.0</pagehelper-spring-boot-starter.version>
 
         <json.version>20231013</json.version>
 
@@ -480,6 +481,12 @@
                 <version>${software.amazon.awssdk.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>tech.powerjob</groupId>
+                <artifactId>powerjob</artifactId>
+                <version>${powerjob-beta.version}</version>
             </dependency>
 
             <!-- JustAuth 的依赖配置-->
@@ -870,7 +877,7 @@
             <dependency>
                 <groupId>com.github.pagehelper</groupId>
                 <artifactId>pagehelper-spring-boot-starter</artifactId>
-                <version>${pagehelper-spring-boot-starter-.version}</version>
+                <version>${pagehelper-spring-boot-starter.version}</version>
             </dependency>
 
             <dependency>

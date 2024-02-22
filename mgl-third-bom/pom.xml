@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>tech.mgl</groupId>
+    <version>${revision}</version>
+    <packaging>pom</packaging>
+    <name>mgl-third-bom</name>
+
+    <licenses>
+        <license>
+            <name>person</name>
+            <url>https://mgl.tech</url>
+            <comments>for person</comments>
+        </license>
+    </licenses>
+    <description>
+        alibaba依赖项
+    </description>
+
+    <url>https://mgl.tech</url>
+
+    <scm>
+        <url>https://mgl.tech</url>
+    </scm>
+
+    <developers>
+        <developer>
+            <name>hotpot</name>
+            <url>https://mgl.tech</url>
+            <email>mgl@mgz.email</email>
+            <id>hotpot</id>
+        </developer>
+    </developers>
+
+    <artifactId>mgl-third-bom</artifactId>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+
+
+        <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
+        <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
+        <revision>3.2.2</revision>
+    </properties>
+
+    <build>
+        <plugins>
+            <plugin>
+                <!-- 版本管理插件-->
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>flatten-maven-plugin</artifactId>
+                <version>${flatten-maven-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>flatten</id>
+                        <phase>process-resources</phase>
+                        <goals>
+                            <goal>flatten</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>flatten.clean</id>
+                        <phase>clean</phase>
+                        <goals>
+                            <goal>clean</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <updatePomFile>true</updatePomFile>
+                    <outputDirectory>target</outputDirectory>
+                    <flattenMode>resolveCiFriendliesOnly</flattenMode>
+                    <!-- See usage on maven site from link above for details -->
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-gpg-plugin</artifactId>
+                <version>${maven-gpg-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>sign-artifacts</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+    <distributionManagement>
+        <repository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2</url>
+        </repository>
+        <snapshotRepository>
+            <id>oss</id>
+            <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
+        </snapshotRepository>
+        <downloadUrl>https://s01.oss.sonatype.org/content/groups/public</downloadUrl>
+    </distributionManagement>
+</project>
