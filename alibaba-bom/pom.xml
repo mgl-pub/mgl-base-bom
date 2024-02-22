@@ -39,8 +39,8 @@
         <sentinel.version>1.8.7</sentinel.version>
         <!--        <seata.version>1.6.1</seata.version>-->
         <seata.version>2.0.0</seata.version>
-        <nacos.client.version>2.2.1</nacos.client.version>
-        <nacos.config.version>2.0.4</nacos.config.version>
+<!--        <nacos.client.version>2.2.1</nacos.client.version>-->
+<!--        <nacos.config.version>2.0.4</nacos.config.version>-->
         <!--<dubbo.version>3.1.0</dubbo.version>-->
 
         <fastjson.version>2.0.46</fastjson.version>
@@ -52,7 +52,7 @@
 
         <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
-        <nacos-config-spring-boot-starter.version>0.2.12</nacos-config-spring-boot-starter.version>
+        <nacos-config-spring-boot-starter.version>0.3.0-RC</nacos-config-spring-boot-starter.version>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
 
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
@@ -69,7 +69,7 @@
         <developer>
             <name>hotpot</name>
             <url>https://mgl.tech</url>
-            <email>mgl@mgz.email</email>
+            <email>i@mgl.ee</email>
             <id>hotpot</id>
         </developer>
     </developers>
@@ -288,6 +288,13 @@
                 <artifactId>nacos-config-spring-boot-actuator</artifactId>
                 <version>${nacos-config-spring-boot-starter.version}</version>
             </dependency>
+
+            <dependency>
+                <groupId>com.alibaba.boot</groupId>
+                <artifactId>nacos-discovery-spring-boot-starter</artifactId>
+                <version>${nacos-config-spring-boot-starter.version}</version>
+            </dependency>
+
 
             <dependency>
                 <groupId>com.alibaba</groupId>

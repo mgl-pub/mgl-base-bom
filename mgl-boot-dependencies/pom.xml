@@ -79,8 +79,6 @@
         <springdoc-starter.version>2.3.0</springdoc-starter.version>
 
 
-        <poi.version>5.2.5</poi.version>
-        <redisson.version>3.27.0</redisson.version>
         <lock4j.version>2.2.7</lock4j.version>
 
 
@@ -90,53 +88,33 @@
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
-        <elasticsearch.version>8.11.3</elasticsearch.version>
-        <elasticsearch-rest-high.version>7.17.16</elasticsearch-rest-high.version>
+        <elasticsearch.version>8.12.1</elasticsearch.version>
+        <elasticsearch-rest-high.version>7.17.18</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
-        <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>33.0.0-jre</guava.version>
-        <protobuf-java.version>4.26.0-RC2</protobuf-java.version>
 
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.661</aws-java-sdk-s3.version>
 
         <software.amazon.awssdk.version>2.24.5</software.amazon.awssdk.version>
 
-        <okhttp.version>4.12.0</okhttp.version>
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
 
         <sa-token.version>1.37.0</sa-token.version>
 
-        <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
-        <easy-es.version>2.0.0-beta4</easy-es.version>
-
-        <hutool.version>5.8.25</hutool.version>
-
-
-        <snakeyaml.version>2.2</snakeyaml.version>
         <jakarta.mail.version>2.0.1</jakarta.mail.version>
-
-
         <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
         <javax.servlet-api.version>4.0.1</javax.servlet-api.version>
-
-        <sms4j.version>3.0.4</sms4j.version>
-        <jpay.version>2.9.10-17</jpay.version>
 
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
         <mapstruct.version>1.5.5.Final</mapstruct.version>
         <mapstruct-plus.version>1.3.6</mapstruct-plus.version>
-        <lombok.version>1.18.30</lombok.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
-        <bouncycastle.version>1.77</bouncycastle.version>
-        <justauth.version>1.16.6</justauth.version>
-        <justauth-spring-boot-starter.version>1.3.2</justauth-spring-boot-starter.version>
-
+        <lombok.version>1.18.30</lombok.version>
         <postgresql.version>42.7.1</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
@@ -145,8 +123,6 @@
 
         <pagehelper.version>6.1.0</pagehelper.version>
         <pagehelper-spring-boot-starter.version>2.1.0</pagehelper-spring-boot-starter.version>
-
-        <json.version>20231013</json.version>
 
 
         <!-- 一些插件版本 -->
@@ -466,15 +442,6 @@
                 <scope>import</scope>
             </dependency>
 
-            <!-- hutool 的依赖配置-->
-            <dependency>
-                <groupId>cn.hutool</groupId>
-                <artifactId>hutool-bom</artifactId>
-                <version>${hutool.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
                 <artifactId>bom</artifactId>
@@ -487,19 +454,6 @@
                 <groupId>tech.powerjob</groupId>
                 <artifactId>powerjob</artifactId>
                 <version>${powerjob-beta.version}</version>
-            </dependency>
-
-            <!-- JustAuth 的依赖配置-->
-            <dependency>
-                <groupId>me.zhyd.oauth</groupId>
-                <artifactId>JustAuth</artifactId>
-                <version>${justauth.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.xkcoding</groupId>
-                <artifactId>justauth-spring-boot-starter</artifactId>
-                <version>${justauth-spring-boot-starter.version}</version>
             </dependency>
 
             <dependency>
@@ -530,17 +484,6 @@
                 <groupId>org.projectlombok</groupId>
                 <artifactId>lombok</artifactId>
                 <version>${lombok.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.apache.poi</groupId>
-                <artifactId>poi</artifactId>
-                <version>${poi.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>org.apache.poi</groupId>
-                <artifactId>poi-ooxml</artifactId>
-                <version>${poi.version}</version>
             </dependency>
 
             <!-- velocity代码生成使用模板 -->
@@ -638,34 +581,9 @@
             </dependency>
 
             <dependency>
-                <groupId>com.squareup.okhttp3</groupId>
-                <artifactId>okhttp</artifactId>
-                <version>${okhttp.version}</version>
-            </dependency>
-
-            <dependency>
                 <groupId>com.amazonaws</groupId>
                 <artifactId>aws-java-sdk-s3</artifactId>
                 <version>${aws-java-sdk-s3.version}</version>
-            </dependency>
-
-            <!--短信sms4j-->
-            <dependency>
-                <groupId>org.dromara.sms4j</groupId>
-                <artifactId>sms4j-spring-boot-starter</artifactId>
-                <version>${sms4j.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.dromara.sms4j</groupId>
-                <artifactId>sms4j-Email-core</artifactId>
-                <version>${sms4j.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.json</groupId>
-                <artifactId>json</artifactId>
-                <version>${json.version}</version>
             </dependency>
 
             <dependency>
@@ -677,13 +595,6 @@
                 <groupId>de.codecentric</groupId>
                 <artifactId>spring-boot-admin-starter-client</artifactId>
                 <version>${spring-boot-admin.version}</version>
-            </dependency>
-
-            <!--redisson-->
-            <dependency>
-                <groupId>org.redisson</groupId>
-                <artifactId>redisson-spring-boot-starter</artifactId>
-                <version>${redisson.version}</version>
             </dependency>
 
             <dependency>
@@ -719,24 +630,6 @@
                         <groupId>tech.powerjob</groupId>
                     </exclusion>
                 </exclusions>
-            </dependency>
-
-            <dependency>
-                <groupId>org.yaml</groupId>
-                <artifactId>snakeyaml</artifactId>
-                <version>${snakeyaml.version}</version>
-            </dependency>
-
-            <!-- 加密包引入 -->
-            <dependency>
-                <groupId>org.bouncycastle</groupId>
-                <artifactId>bcprov-jdk15to18</artifactId>
-                <version>${bouncycastle.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>org.bouncycastle</groupId>
-                <artifactId>bcprov-jdk18on</artifactId>
-                <version>${bouncycastle.version}</version>
             </dependency>
 
             <dependency>
@@ -808,11 +701,6 @@
             </dependency>
 
             <dependency>
-                <groupId>org.dromara.easy-es</groupId>
-                <artifactId>easy-es-boot-starter</artifactId>
-                <version>${easy-es.version}</version>
-            </dependency>
-            <dependency>
                 <groupId>org.elasticsearch</groupId>
                 <artifactId>elasticsearch</artifactId>
                 <version>${elasticsearch.version}</version>
@@ -829,13 +717,6 @@
                 <artifactId>tencentcloud-sdk-java</artifactId>
                 <version>${tencent.sms.version}</version>
             </dependency>-->
-
-            <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-            <dependency>
-                <groupId>com.google.guava</groupId>
-                <artifactId>guava</artifactId>
-                <version>${guava.version}</version>
-            </dependency>
 
             <dependency>
                 <groupId>javax.xml.bind</groupId>
@@ -860,19 +741,6 @@
                 <artifactId>javax.servlet-api</artifactId>
                 <version>${javax.servlet-api.version}</version>
             </dependency>
-
-            <dependency>
-                <groupId>com.google.protobuf</groupId>
-                <artifactId>protobuf-java</artifactId>
-                <version>${protobuf-java.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.google.protobuf</groupId>
-                <artifactId>protobuf-java-util</artifactId>
-                <version>${protobuf-java.version}</version>
-            </dependency>
-
 
             <dependency>
                 <groupId>com.github.pagehelper</groupId>
