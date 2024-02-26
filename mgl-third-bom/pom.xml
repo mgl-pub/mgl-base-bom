@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
-        <revision>3.2.2</revision>
+        <revision>3.2.3</revision>
 
 
         <sms4j.version>3.1.1</sms4j.version>
@@ -73,6 +73,8 @@
         <redisson.version>3.27.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
+
+        <apm-toolkit>9.1.0</apm-toolkit>
     </properties>
 
     <dependencies>
@@ -82,6 +84,18 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.apache.skywalking</groupId>
+                <artifactId>apm-toolkit-trace</artifactId>
+                <version>${apm-toolkit}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.skywalking</groupId>
+                <artifactId>apm-toolkit-logback-1.x</artifactId>
+                <version>${apm-toolkit}</version>
+            </dependency>
+
             <dependency>
                 <groupId>com.squareup.okhttp3</groupId>
                 <artifactId>okhttp</artifactId>
