@@ -115,7 +115,7 @@
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <lombok.version>1.18.30</lombok.version>
-        <postgresql.version>42.7.1</postgresql.version>
+        <postgresql.version>42.7.2</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>

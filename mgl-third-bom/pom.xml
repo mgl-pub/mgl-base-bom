@@ -63,7 +63,6 @@
 
         <hutool.version>5.8.26</hutool.version>
 
-        <poi.version>5.2.5</poi.version>
 
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
         <guava.version>33.0.0-jre</guava.version>
@@ -74,7 +73,20 @@
 
         <okhttp.version>4.12.0</okhttp.version>
 
+
+        <!--apache start-->
+        <commons-compress.version>1.26.0</commons-compress.version>
         <apm-toolkit>9.1.0</apm-toolkit>
+        <poi.version>5.2.5</poi.version>
+        <commons-io.version>2.15.1</commons-io.version>
+        <commons-codec.version>1.16.1</commons-codec.version>
+        <commons-exec.version>1.4.0</commons-exec.version>
+        <commons-fileupload2.version>2.0.0-M2</commons-fileupload2.version>
+        <commons-lang3.version>3.14.0</commons-lang3.version>
+        <commons-text.version>1.11.0</commons-text.version>
+        <commons-email.version>1.6.0</commons-email.version>
+        <commons-crypto.version>1.2.0</commons-crypto.version>
+        <!--apache end-->
     </properties>
 
     <dependencies>
@@ -84,6 +96,61 @@
 
     <dependencyManagement>
         <dependencies>
+            <!--apache-->
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-crypto</artifactId>
+                <version>${commons-crypto.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-lang3</artifactId>
+                <version>${commons-lang3.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-email</artifactId>
+                <version>${commons-email.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-text</artifactId>
+                <version>${commons-text.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-fileupload2</artifactId>
+                <version>${commons-fileupload2.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-exec</artifactId>
+                <version>${commons-exec.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>commons-codec</groupId>
+                <artifactId>commons-codec</artifactId>
+                <version>${commons-codec.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>commons-io</groupId>
+                <artifactId>commons-io</artifactId>
+                <version>${commons-io.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-compress</artifactId>
+                <version>${commons-compress.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>org.apache.skywalking</groupId>
                 <artifactId>apm-toolkit-trace</artifactId>
@@ -95,6 +162,7 @@
                 <artifactId>apm-toolkit-logback-1.x</artifactId>
                 <version>${apm-toolkit}</version>
             </dependency>
+            <!--            apache end-->
 
             <dependency>
                 <groupId>com.squareup.okhttp3</groupId>
