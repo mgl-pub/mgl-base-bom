@@ -87,6 +87,12 @@
         <commons-email.version>1.6.0</commons-email.version>
         <commons-crypto.version>1.2.0</commons-crypto.version>
         <!--apache end-->
+
+        <!--        eclipse-->
+        <parsson.version>1.1.5</parsson.version>
+        <!--        eclipse end-->
+
+        <vertx-web.version>4.5.4</vertx-web.version>
     </properties>
 
     <dependencies>
@@ -96,6 +102,18 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>io.vertx</groupId>
+                <artifactId>vertx-web</artifactId>
+                <version>${vertx-web.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.eclipse.parsson</groupId>
+                <artifactId>parsson</artifactId>
+                <version>${parsson.version}</version>
+            </dependency>
+
             <!--apache-->
             <dependency>
                 <groupId>org.apache.commons</groupId>
