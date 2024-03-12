@@ -37,7 +37,7 @@
         <spring-cloud.version>2023.0.0</spring-cloud.version>
 
         <java.version>21</java.version>
-        <kotlin.version>1.9.21</kotlin.version>
+        <kotlin.version>1.9.22</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -61,7 +61,7 @@
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.8.0</mybatis-flex.version>
+        <mybatis-flex.version>1.8.2</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.5</mybatis-plus.version>
 
@@ -123,6 +123,8 @@
 
         <pagehelper.version>6.1.0</pagehelper.version>
         <pagehelper-spring-boot-starter.version>2.1.0</pagehelper-spring-boot-starter.version>
+
+        <mybatis-flex-kotlin-extensions.version>1.0.7</mybatis-flex-kotlin-extensions.version>
 
 
         <!-- 一些插件版本 -->
@@ -440,7 +442,28 @@
                 <version>${mybatis-flex.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+                <exclusions>
+                    <exclusion>
+                        <groupId>org.mybatis</groupId>
+                        <artifactId>mybatis</artifactId>
+                    </exclusion>
+                </exclusions>
             </dependency>
+
+
+            <!--kotlin扩展库-->
+            <dependency>
+                <groupId>com.mybatis-flex</groupId>
+                <artifactId>mybatis-flex-kotlin-extensions</artifactId>
+                <version>${mybatis-flex-kotlin-extensions.version}</version>
+            </dependency>
+            <!--核心库-->
+            <dependency>
+                <groupId>com.mybatis-flex</groupId>
+                <artifactId>mybatis-flex-core</artifactId>
+                <version>${mybatis-flex.version}</version>
+            </dependency>
+
 
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
@@ -528,6 +551,11 @@
                 <version>${sa-token.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>org.mybatis</groupId>
+                <artifactId>mybatis</artifactId>
+                <version>${mybatis.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.mybatis.spring.boot</groupId>
