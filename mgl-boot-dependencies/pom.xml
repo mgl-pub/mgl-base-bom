@@ -31,9 +31,9 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.2.3</revision>
-        <spring-boot.version>3.2.3</spring-boot.version>
-        <mgl-boot.version>3.2.3</mgl-boot.version>
+        <revision>3.2.4</revision>
+        <spring-boot.version>3.2.4</spring-boot.version>
+        <mgl-boot.version>3.2.4</mgl-boot.version>
         <spring-cloud.version>2023.0.0</spring-cloud.version>
 
         <java.version>21</java.version>
@@ -84,11 +84,11 @@
 
         <xxl-job.version>2.4.0</xxl-job.version>
         <powerjob.version>4.3.6</powerjob.version>
-        <powerjob-beta.version>5.0.0-beta2</powerjob-beta.version>
+        <powerjob-beta.version>5.0.1-beta</powerjob-beta.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
-        <elasticsearch.version>8.12.1</elasticsearch.version>
+        <elasticsearch.version>8.12.2</elasticsearch.version>
         <elasticsearch-rest-high.version>7.17.18</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
@@ -111,7 +111,7 @@
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
         <mapstruct.version>1.5.5.Final</mapstruct.version>
-        <mapstruct-plus.version>1.3.6</mapstruct-plus.version>
+        <mapstruct-plus.version>1.4.0</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <lombok.version>1.18.30</lombok.version>
