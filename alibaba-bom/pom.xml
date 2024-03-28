@@ -30,11 +30,13 @@
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
-        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>
+        <spring-cloud-alibaba.version>2023.0.0.0-RC1</spring-cloud-alibaba.version>
+<!--        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>-->
 <!--        <dubbo.version>3.3.0-beta.1</dubbo.version>-->
         <dubbo.version>3.2.11</dubbo.version>
+        <dubbo-beta.version>3.3.0-beta.2</dubbo-beta.version>
 
-        <druid.version>1.2.21</druid.version>
+        <druid.version>1.2.22</druid.version>
 
         <!-- alibaba -->
         <sentinel.version>1.8.7</sentinel.version>
@@ -44,12 +46,12 @@
 <!--        <nacos.config.version>2.0.4</nacos.config.version>-->
         <!--<dubbo.version>3.1.0</dubbo.version>-->
 
-        <fastjson.version>2.0.47</fastjson.version>
+        <fastjson.version>2.0.48</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.47</fastjson2.version>
+        <fastjson2.version>2.0.48</fastjson2.version>
 
-        <easyexcel.version>3.3.3</easyexcel.version>
+        <easyexcel.version>3.3.4</easyexcel.version>
 
         <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
@@ -251,6 +253,12 @@
             <dependency>
                 <groupId>com.alibaba.fastjson2</groupId>
                 <artifactId>fastjson2-extension-spring6</artifactId>
+                <version>${fastjson2.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.alibaba.fastjson2</groupId>
+                <artifactId>fastjson2-kotlin</artifactId>
                 <version>${fastjson2.version}</version>
             </dependency>
 

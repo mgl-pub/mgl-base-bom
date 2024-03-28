@@ -46,10 +46,10 @@
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
 
-        <spring-context-support.version>6.1.4</spring-context-support.version>
+        <spring-context-support.version>6.1.5</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.2.2</spring-boot-admin.version>
+        <spring-boot-admin.version>3.2.3</spring-boot-admin.version>
 
         <hibernate.version>6.4.4.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
