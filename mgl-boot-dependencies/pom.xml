@@ -61,7 +61,7 @@
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.8.4</mybatis-flex.version>
+        <mybatis-flex.version>1.8.5</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.5</mybatis-plus.version>
 
@@ -74,9 +74,9 @@
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.20</swagger.core.version>
-        <springdoc.version>1.7.0</springdoc.version>
-        <springdoc-starter.version>2.3.0</springdoc-starter.version>
+        <swagger.core.version>2.2.21</swagger.core.version>
+        <springdoc.version>1.8.0</springdoc.version>
+        <springdoc-starter.version>2.4.0</springdoc-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
