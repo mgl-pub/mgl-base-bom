@@ -348,7 +348,6 @@
                     <!-- See usage on maven site from link above for details -->
                 </configuration>
             </plugin>
-<!--
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
@@ -363,9 +362,8 @@
                     </execution>
                 </executions>
             </plugin>
--->
 
-
+<!--
             <plugin>
                 <groupId>org.simplify4u.plugins</groupId>
                 <artifactId>sign-maven-plugin</artifactId>
@@ -377,7 +375,7 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>
+            </plugin>-->
         </plugins>
     </build>
     <distributionManagement>

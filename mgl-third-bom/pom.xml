@@ -453,7 +453,7 @@
                     <!-- See usage on maven site from link above for details -->
                 </configuration>
             </plugin>
-            <!--<plugin>
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
                 <version>${maven-gpg-plugin.version}</version>
@@ -466,8 +466,8 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>-->
-
+            </plugin>
+<!--
 
             <plugin>
                 <groupId>org.simplify4u.plugins</groupId>
@@ -480,7 +480,7 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>
+            </plugin>-->
         </plugins>
     </build>
 

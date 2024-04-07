@@ -128,7 +128,7 @@
                     <!-- See usage on maven site from link above for details -->
                 </configuration>
             </plugin>
-<!--            <plugin>
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
                 <version>${maven-gpg-plugin.version}</version>
@@ -141,10 +141,10 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>-->
+            </plugin>
 
 
-            <plugin>
+           <!-- <plugin>
                 <groupId>org.simplify4u.plugins</groupId>
                 <artifactId>sign-maven-plugin</artifactId>
                 <version>1.1.0</version>
@@ -155,7 +155,7 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>
+            </plugin>-->
         </plugins>
     </build>
 
