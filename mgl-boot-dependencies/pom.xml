@@ -31,20 +31,20 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>3.2.4</revision>
+        <revision>2024.4.1</revision>
         <spring-boot.version>3.2.4</spring-boot.version>
         <mgl-boot.version>3.2.4</mgl-boot.version>
-        <spring-cloud.version>2023.0.0</spring-cloud.version>
+        <spring-cloud.version>2023.0.1</spring-cloud.version>
 
         <java.version>21</java.version>
-        <kotlin.version>1.9.22</kotlin.version>
+        <kotlin.version>1.9.23</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
-        <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
+        <maven-gpg-plugin.version>3.2.2</maven-gpg-plugin.version>
 
         <spring-context-support.version>6.1.5</spring-context-support.version>
 
@@ -61,7 +61,7 @@
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.8.5</mybatis-flex.version>
+        <mybatis-flex.version>1.8.6</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.5</mybatis-plus.version>
 
@@ -115,7 +115,7 @@
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <lombok.version>1.18.30</lombok.version>
-        <postgresql.version>42.7.2</postgresql.version>
+        <postgresql.version>42.7.3</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
@@ -128,7 +128,7 @@
 
 
         <!-- 一些插件版本 -->
-        <maven-compiler-plugin.vserion>3.12.1</maven-compiler-plugin.vserion>
+        <maven-compiler-plugin.vserion>3.13.0</maven-compiler-plugin.vserion>
         <maven-jar-plugin.vserion>3.3.0</maven-jar-plugin.vserion>
         <maven-war-plugin.version>3.4.0</maven-war-plugin.version>
         <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
@@ -146,6 +146,8 @@
         <maven-shade-plugin.version>3.5.1</maven-shade-plugin.version>
         <maven-source-plugin.version>3.3.0</maven-source-plugin.version>
         <maven-surefire-plugin.version>3.2.3</maven-surefire-plugin.version>
+
+        <springdoc-openapi-starter-common.version>2.5.0</springdoc-openapi-starter-common.version>
     </properties>
 
     <build>
@@ -278,7 +280,7 @@
                         </excludes>-->
                     </configuration>
                 </plugin>
-                <plugin>
+                <!--<plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-resources-plugin</artifactId>
                     <configuration>
@@ -288,7 +290,7 @@
                         </delimiters>
                         <useDefaultDelimiters>false</useDefaultDelimiters>
                     </configuration>
-                </plugin>
+                </plugin>-->
                 <plugin>
                     <groupId>org.graalvm.buildtools</groupId>
                     <artifactId>native-maven-plugin</artifactId>
@@ -399,7 +401,7 @@
                 </configuration>
             </plugin>
 
-            <plugin>
+            <!--<plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
                 <version>${maven-gpg-plugin.version}</version>
@@ -407,6 +409,25 @@
                     <execution>
                         <id>sign-artifacts</id>
                         <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                        <configuration>
+                            <gpgArguments>
+                                <arg>&#45;&#45;pinentry-mode</arg>
+                                <arg>loopback</arg>
+                            </gpgArguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>-->
+
+            <plugin>
+                <groupId>org.simplify4u.plugins</groupId>
+                <artifactId>sign-maven-plugin</artifactId>
+                <version>1.1.0</version>
+                <executions>
+                    <execution>
                         <goals>
                             <goal>sign</goal>
                         </goals>
@@ -471,6 +492,12 @@
                 <version>${software.amazon.awssdk.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-common</artifactId>
+                <version>${springdoc-openapi-starter-common.version}</version>
             </dependency>
 
             <dependency>

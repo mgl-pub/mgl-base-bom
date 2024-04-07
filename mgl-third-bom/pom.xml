@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
-        <revision>3.2.4</revision>
+        <revision>2024.4.1</revision>
 
 
         <sms4j.version>3.2.0</sms4j.version>
@@ -69,16 +69,16 @@
 
         <protobuf-java.version>4.26.0-RC2</protobuf-java.version>
 
-        <redisson.version>3.27.0</redisson.version>
+        <redisson.version>3.27.2</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
 
         <!--apache start-->
         <commons-compress.version>1.26.0</commons-compress.version>
-        <apm-toolkit>9.1.0</apm-toolkit>
+        <apm-toolkit>9.2.0</apm-toolkit>
         <poi.version>5.2.5</poi.version>
-        <commons-io.version>2.15.1</commons-io.version>
+        <commons-io.version>2.16.0</commons-io.version>
         <commons-codec.version>1.16.1</commons-codec.version>
         <commons-exec.version>1.4.0</commons-exec.version>
         <commons-fileupload2.version>2.0.0-M2</commons-fileupload2.version>
@@ -89,10 +89,30 @@
         <!--apache end-->
 
         <!--        eclipse-->
-        <parsson.version>1.1.5</parsson.version>
+        <parsson.version>1.1.6</parsson.version>
         <!--        eclipse end-->
 
-        <vertx-web.version>4.5.4</vertx-web.version>
+        <vertx-web.version>4.5.7</vertx-web.version>
+
+        <dom4j.version>2.1.4</dom4j.version>
+
+        <org.eclipse.jgit.version>6.9.0.202403050737-r</org.eclipse.jgit.version>
+        <!--  6.8.0.202311291450-r-->
+
+        <HikariCP.version>5.1.0</HikariCP.version>
+
+        <hibernate-hikaricp.version>6.5.0.CR1</hibernate-hikaricp.version>
+
+        <caffeine.version>3.1.8</caffeine.version>
+        <oshi.version>6.5.0</oshi.version>
+
+        <jjwt.version>0.12.5</jjwt.version>
+
+        <aws.sdk.version>2.25.25</aws.sdk.version>
+
+        <aws.crt.version>0.29.14</aws.crt.version>
+
+        <commons-collections4.version>4.5.0-M1</commons-collections4.version>
     </properties>
 
     <dependencies>
@@ -102,6 +122,103 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-collections4</artifactId>
+                <version>${commons-collections4.version}</version>
+            </dependency>
+
+            <!--  AWS SDK for Java 2.x  -->
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>s3</artifactId>
+                <version>${aws.sdk.version}</version>
+            </dependency>
+
+            <!-- 使用AWS基于 CRT 的 S3 客户端 -->
+            <dependency>
+                <groupId>software.amazon.awssdk.crt</groupId>
+                <artifactId>aws-crt</artifactId>
+                <version>${aws.crt.version}</version>
+            </dependency>
+            <!-- 基于 AWS CRT 的 S3 客户端的性能增强的 S3 传输管理器 -->
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>s3-transfer-manager</artifactId>
+                <version>${aws.sdk.version}</version>
+            </dependency>
+
+            <!-- Token生成与解析-->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt</artifactId>
+                <version>${jjwt.version}</version>
+            </dependency>
+
+
+            <!-- 验证码 -->
+            <!--      <dependency>
+                      <groupId>pro.fessional</groupId>
+                      <artifactId>kaptcha</artifactId>
+                      <version>${kaptcha.version}</version>
+                  </dependency>
+      -->
+            <!-- 获取系统信息 -->
+            <dependency>
+                <groupId>com.github.oshi</groupId>
+                <artifactId>oshi-core</artifactId>
+                <version>${oshi.version}</version>
+            </dependency>
+
+            <!-- caffeine缓存 -->
+            <dependency>
+                <groupId>com.github.ben-manes.caffeine</groupId>
+                <artifactId>caffeine</artifactId>
+                <version>${caffeine.version}</version>
+            </dependency>
+
+            <!-- hikaricp for hibernate-->
+            <dependency>
+                <groupId>org.hibernate.orm</groupId>
+                <artifactId>hibernate-hikaricp</artifactId>
+                <version>${hibernate-hikaricp.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.hibernate</groupId>
+                <artifactId>hibernate-hikaricp</artifactId>
+                <version>${hibernate-hikaricp.version}</version>
+            </dependency>
+
+            <!-- hikaricp for hibernate end -->
+
+            <!-- 数据库连接池-->
+            <dependency>
+                <groupId>com.zaxxer</groupId>
+                <artifactId>HikariCP</artifactId>
+                <version>${HikariCP.version}</version>
+            </dependency>
+
+
+            <!-- Core Library -->
+            <dependency>
+                <groupId>org.eclipse.jgit</groupId>
+                <artifactId>org.eclipse.jgit</artifactId>
+                <version>${org.eclipse.jgit.version}</version>
+            </dependency>
+
+            <!-- Smart HTTP Servlet -->
+            <dependency>
+                <groupId>org.eclipse.jgit</groupId>
+                <artifactId>org.eclipse.jgit.http.server</artifactId>
+                <version>${org.eclipse.jgit.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.dom4j</groupId>
+                <artifactId>dom4j</artifactId>
+                <version>${dom4j.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>io.vertx</groupId>
                 <artifactId>vertx-web</artifactId>
@@ -336,7 +453,7 @@
                     <!-- See usage on maven site from link above for details -->
                 </configuration>
             </plugin>
-            <plugin>
+            <!--<plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-gpg-plugin</artifactId>
                 <version>${maven-gpg-plugin.version}</version>
@@ -344,6 +461,20 @@
                     <execution>
                         <id>sign-artifacts</id>
                         <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>-->
+
+
+            <plugin>
+                <groupId>org.simplify4u.plugins</groupId>
+                <artifactId>sign-maven-plugin</artifactId>
+                <version>1.1.0</version>
+                <executions>
+                    <execution>
                         <goals>
                             <goal>sign</goal>
                         </goals>
