@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
-        <revision>2024.4.1</revision>
+        <revision>2024.4.2</revision>
 
 
         <sms4j.version>3.2.0</sms4j.version>
