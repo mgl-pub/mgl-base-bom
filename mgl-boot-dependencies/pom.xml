@@ -31,7 +31,7 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2024.4.2</revision>
+        <revision>2024.4.3</revision>
         <spring-boot.version>3.2.4</spring-boot.version>
         <mgl-boot.version>2024.4.2</mgl-boot.version>
         <spring-cloud.version>2023.0.1</spring-cloud.version>
@@ -57,11 +57,11 @@
 
         <mysql.version>8.3.0</mysql.version>
 
-        <mybatis.version>3.5.15</mybatis.version>
+        <mybatis.version>3.5.16</mybatis.version>
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.8.6</mybatis-flex.version>
+        <mybatis-flex.version>1.8.7</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.6</mybatis-plus.version>
 
@@ -76,7 +76,7 @@
 
         <swagger.core.version>2.2.21</swagger.core.version>
         <springdoc.version>1.8.0</springdoc.version>
-        <springdoc-starter.version>2.4.0</springdoc-starter.version>
+        <springdoc-starter.version>2.5.0</springdoc-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
@@ -116,6 +116,7 @@
 
         <lombok.version>1.18.30</lombok.version>
         <postgresql.version>42.7.3</postgresql.version>
+        <postgresql.version>42.7.3</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
@@ -148,6 +149,11 @@
         <maven-surefire-plugin.version>3.2.3</maven-surefire-plugin.version>
 
         <springdoc-openapi-starter-common.version>2.5.0</springdoc-openapi-starter-common.version>
+
+
+        <postgis.version>2023.1.0</postgis.version>
+
+        <waffle-jna.version>3.3.0</waffle-jna.version>
     </properties>
 
     <build>
@@ -479,6 +485,23 @@
                 <version>${mybatis-flex.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>net.postgis</groupId>
+                <artifactId>postgis-jdbc</artifactId>
+                <version>${postgis.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>net.postgis</groupId>
+                <artifactId>postgis-geometry</artifactId>
+                <version>${postgis.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.github.waffle</groupId>
+                <artifactId>waffle-jna</artifactId>
+                <version>${waffle-jna.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
