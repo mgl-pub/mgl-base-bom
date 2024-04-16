@@ -115,6 +115,8 @@
         <aws.crt.version>0.29.14</aws.crt.version>
 
         <commons-collections4.version>4.5.0-M1</commons-collections4.version>
+
+        <zxing.version>3.5.3</zxing.version>
     </properties>
 
     <dependencies>
@@ -124,6 +126,22 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>com.google.zxing</groupId>
+                <artifactId>javase</artifactId>
+                <version>${zxing.version}</version>
+                <optional>true</optional>
+            </dependency>
+
+            <dependency>
+                <groupId>com.google.zxing</groupId>
+                <artifactId>core</artifactId>
+                <version>${zxing.version}</version>
+                <optional>true</optional>
+            </dependency>
+
+
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-collections4</artifactId>

@@ -33,7 +33,7 @@
 
     <properties>
         <revision>2024.4.3</revision>
-        <mgl-boot.version>2024.4.2</mgl-boot.version>
+        <mgl-boot.version>2024.4.3</mgl-boot.version>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
