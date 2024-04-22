@@ -117,6 +117,8 @@
         <commons-collections4.version>4.5.0-M1</commons-collections4.version>
 
         <zxing.version>3.5.3</zxing.version>
+
+        <flowable.version>7.0.1</flowable.version>
     </properties>
 
     <dependencies>
@@ -126,6 +128,18 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>org.flowable</groupId>
+                <artifactId>flowable-engine</artifactId>
+                <version>${flowable.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.flowable</groupId>
+                <artifactId>flowable-spring-boot-starter</artifactId>
+                <version>${flowable.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>com.google.zxing</groupId>
@@ -487,20 +501,20 @@
                     </execution>
                 </executions>
             </plugin>
-<!--
+            <!--
 
-            <plugin>
-                <groupId>org.simplify4u.plugins</groupId>
-                <artifactId>sign-maven-plugin</artifactId>
-                <version>1.1.0</version>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>sign</goal>
-                        </goals>
-                    </execution>
-                </executions>
-            </plugin>-->
+                        <plugin>
+                            <groupId>org.simplify4u.plugins</groupId>
+                            <artifactId>sign-maven-plugin</artifactId>
+                            <version>1.1.0</version>
+                            <executions>
+                                <execution>
+                                    <goals>
+                                        <goal>sign</goal>
+                                    </goals>
+                                </execution>
+                            </executions>
+                        </plugin>-->
         </plugins>
     </build>
 
