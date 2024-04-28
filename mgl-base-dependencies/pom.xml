@@ -31,7 +31,7 @@
     </description>
 
     <properties>
-        <revision>2024.4.3</revision>
+        <revision>2024.4.4</revision>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -44,12 +44,12 @@
         <mgl-templates.version>3.0</mgl-templates.version>
         <mgl-res.version>3.0</mgl-res.version>
         <!-- vnchina-utils.version -->
-        <mgl-utils.version>2024.4.3</mgl-utils.version>
+        <mgl-utils.version>2024.4.4</mgl-utils.version>
         <mgl-ip2region.version>1.1.1</mgl-ip2region.version>
 
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
-        <maven-gpg-plugin.version>3.2.2</maven-gpg-plugin.version>
+        <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
     </properties>
 
     <dependencyManagement>

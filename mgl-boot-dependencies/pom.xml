@@ -31,7 +31,7 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2024.4.3</revision>
+        <revision>2024.4.4</revision>
         <spring-boot.version>3.2.4</spring-boot.version>
         <mgl-boot.version>2024.4.3</mgl-boot.version>
         <spring-cloud.version>2023.0.1</spring-cloud.version>
@@ -44,7 +44,7 @@
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
-        <maven-gpg-plugin.version>3.2.2</maven-gpg-plugin.version>
+        <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
 
         <spring-context-support.version>6.1.5</spring-context-support.version>
 

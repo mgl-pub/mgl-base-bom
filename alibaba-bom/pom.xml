@@ -20,7 +20,7 @@
     </description>
 
     <properties>
-        <revision>2024.4.3</revision>
+        <revision>2024.4.4</revision>
         <project.encode>UTF-8</project.encode>
         <java.version>21</java.version>
         <kotlin.version>1.9.23</kotlin.version>
@@ -30,7 +30,7 @@
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
-        <spring-cloud-alibaba.version>2023.0.0.0-RC1</spring-cloud-alibaba.version>
+        <spring-cloud-alibaba.version>2023.0.1.0</spring-cloud-alibaba.version>
 <!--        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>-->
 <!--        <dubbo.version>3.3.0-beta.1</dubbo.version>-->
         <dubbo.version>3.2.11</dubbo.version>
@@ -58,7 +58,7 @@
         <nacos-config-spring-boot-starter.version>0.3.0-RC</nacos-config-spring-boot-starter.version>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
 
-        <maven-gpg-plugin.version>3.2.2</maven-gpg-plugin.version>
+        <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
 
         <spring-context-support-alibaba.version>1.0.11</spring-context-support-alibaba.version>
     </properties>
