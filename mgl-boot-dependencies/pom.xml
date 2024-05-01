@@ -154,6 +154,8 @@
         <postgis.version>2023.1.0</postgis.version>
 
         <waffle-jna.version>3.3.0</waffle-jna.version>
+
+        <spring-ai.version>1.0.3</spring-ai.version>
     </properties>
 
     <build>
@@ -471,6 +473,13 @@
                 </exclusions>
             </dependency>
 
+<!--            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>-->
 
             <!--kotlin扩展库-->
             <dependency>
