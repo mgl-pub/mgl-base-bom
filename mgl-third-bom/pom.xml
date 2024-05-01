@@ -44,11 +44,11 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
-        <revision>2024.4.4</revision>
+        <revision>2024.5.1</revision>
 
 
         <sms4j.version>3.2.1</sms4j.version>
-        <jpay.version>2.9.10-17</jpay.version>
+        <jpay.version>2.9.11</jpay.version>
         <json.version>20231013</json.version>
 
         <justauth.version>1.16.6</justauth.version>
@@ -76,7 +76,7 @@
 
         <!--apache start-->
         <commons-compress.version>1.26.1</commons-compress.version>
-        <commons-io.version>2.16.0</commons-io.version>
+        <commons-io.version>2.16.1</commons-io.version>
         <commons-codec.version>1.16.1</commons-codec.version>
         <commons-exec.version>1.4.0</commons-exec.version>
         <commons-fileupload2.version>2.0.0-M2</commons-fileupload2.version>
@@ -106,7 +106,7 @@
         <hibernate-hikaricp.version>6.5.0.CR1</hibernate-hikaricp.version>
 
         <caffeine.version>3.1.8</caffeine.version>
-        <oshi.version>6.5.0</oshi.version>
+        <oshi.version>6.6.0</oshi.version>
 
         <jjwt.version>0.12.5</jjwt.version>
 
