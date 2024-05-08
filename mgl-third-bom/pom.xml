@@ -65,9 +65,9 @@
 
 
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>33.1.0-jre</guava.version>
+        <guava.version>33.2.0-jre</guava.version>
 
-        <protobuf-java.version>4.26.1</protobuf-java.version>
+        <protobuf-java.version>4.27.0-RC1</protobuf-java.version>
 
         <redisson.version>3.29.0</redisson.version>
 
@@ -84,6 +84,7 @@
         <commons-text.version>1.12.0</commons-text.version>
         <commons-email.version>1.6.0</commons-email.version>
         <commons-crypto.version>1.2.0</commons-crypto.version>
+        <commons-csv.version>1.11.0</commons-csv.version>
 
         <apm-toolkit>9.2.0</apm-toolkit>
         <poi.version>5.2.5</poi.version>
@@ -132,6 +133,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-csv</artifactId>
+                <version>${commons-csv.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>org.apache.pdfbox</groupId>
                 <artifactId>pdfbox</artifactId>
@@ -383,7 +390,7 @@
             <!-- 统一 guava 版本 解决隐式漏洞问题 -->
             <dependency>
                 <groupId>com.google.guava</groupId>
-                <artifactId>guava</artifactId>
+                <artifactId>guava-bom</artifactId>
                 <version>${guava.version}</version>
             </dependency>
 
