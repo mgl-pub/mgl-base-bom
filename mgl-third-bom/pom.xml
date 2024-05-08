@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
-        <revision>2024.5.1</revision>
+        <revision>2024.5.4</revision>
 
 
         <sms4j.version>3.2.1</sms4j.version>
@@ -121,6 +121,8 @@
         <flowable.version>7.0.1</flowable.version>
 
         <mica.version>3.2.4</mica.version>
+
+        <pdfbox.version>3.0.2</pdfbox.version>
     </properties>
 
     <dependencies>
@@ -130,6 +132,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.apache.pdfbox</groupId>
+                <artifactId>pdfbox</artifactId>
+                <version>${pdfbox.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>net.dreamlu</groupId>
                 <artifactId>mica-core</artifactId>

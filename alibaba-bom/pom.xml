@@ -20,7 +20,7 @@
     </description>
 
     <properties>
-        <revision>2024.5.1</revision>
+        <revision>2024.5.4</revision>
         <project.encode>UTF-8</project.encode>
         <java.version>21</java.version>
         <kotlin.version>1.9.23</kotlin.version>
