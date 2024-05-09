@@ -31,9 +31,9 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2024.5.4</revision>
-        <spring-boot.version>3.2.4</spring-boot.version>
-        <mgl-boot.version>2024.4.3</mgl-boot.version>
+        <revision>2024.5.8</revision>
+        <mgl-boot.version>2024.5.8</mgl-boot.version>
+        <spring-boot.version>3.2.5</spring-boot.version>
         <spring-cloud.version>2023.0.1</spring-cloud.version>
         <spring-cloud-vault.version>4.1.1</spring-cloud-vault.version>
 
