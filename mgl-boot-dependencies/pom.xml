@@ -110,10 +110,10 @@
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
         <mapstruct.version>1.5.5.Final</mapstruct.version>
-        <mapstruct-plus.version>1.4.0</mapstruct-plus.version>
+        <mapstruct-plus.version>1.4.2</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
-        <lombok.version>1.18.30</lombok.version>
+        <lombok.version>1.18.32</lombok.version>
         <postgresql.version>42.7.3</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>

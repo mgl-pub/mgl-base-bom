@@ -65,11 +65,11 @@
 
 
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>33.2.0-jre</guava.version>
+        <guava.version>33.2.1-jre</guava.version>
 
         <protobuf-java.version>4.27.0-RC1</protobuf-java.version>
 
-        <redisson.version>3.31.0</redisson.version>
+        <redisson.version>3.32.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
@@ -133,6 +133,15 @@
 
     <dependencyManagement>
         <dependencies>
+            <!-- 统一 guava 版本 解决隐式漏洞问题 -->
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava-bom</artifactId>
+                <version>${guava.version}</version>
+                <scope>import</scope>
+                <type>pom</type>
+            </dependency>
+
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-csv</artifactId>
@@ -385,13 +394,6 @@
                 <groupId>com.google.protobuf</groupId>
                 <artifactId>protobuf-java-util</artifactId>
                 <version>${protobuf-java.version}</version>
-            </dependency>
-
-            <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-            <dependency>
-                <groupId>com.google.guava</groupId>
-                <artifactId>guava-bom</artifactId>
-                <version>${guava.version}</version>
             </dependency>
 
             <dependency>
