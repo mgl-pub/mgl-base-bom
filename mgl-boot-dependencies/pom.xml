@@ -88,7 +88,7 @@
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
         <elasticsearch.version>8.14.1</elasticsearch.version>
-<!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
+        <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
         <elasticsearch-rest-high.version>7.17.22</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
@@ -110,7 +110,7 @@
 
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
-<!--        <mapstruct.version>1.5.5.Final</mapstruct.version>-->
+        <!--        <mapstruct.version>1.5.5.Final</mapstruct.version>-->
         <mapstruct.version>1.6.0.Beta2</mapstruct.version>
         <mapstruct-plus.version>1.4.3</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
@@ -476,13 +476,13 @@
                 </exclusions>
             </dependency>
 
-<!--            <dependency>
-                <groupId>org.springframework.ai</groupId>
-                <artifactId>spring-ai-bom</artifactId>
-                <version>${spring-ai.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>-->
+            <!--            <dependency>
+                            <groupId>org.springframework.ai</groupId>
+                            <artifactId>spring-ai-bom</artifactId>
+                            <version>${spring-ai.version}</version>
+                            <type>pom</type>
+                            <scope>import</scope>
+                        </dependency>-->
 
             <!--kotlin扩展库-->
             <dependency>
@@ -653,6 +653,12 @@
             <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>mybatis-plus-annotation</artifactId>
+                <version>${mybatis-plus.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-extension</artifactId>
                 <version>${mybatis-plus.version}</version>
             </dependency>
 

@@ -85,6 +85,10 @@
 
         <maven-javadoc-plugin.vserion>3.7.0</maven-javadoc-plugin.vserion>
         <!-- end -->
+
+
+        <logback-adapter.version>1.1.1</logback-adapter.version>
+
     </properties>
     <url>https://mgl.tech</url>
 
@@ -120,6 +124,12 @@
                             <artifactId>nacos-config</artifactId>
                             <version>${nacos.config.version}</version>
                         </dependency>-->
+
+            <dependency>
+                <groupId>com.alibaba.nacos</groupId>
+                <artifactId>logback-adapter</artifactId>
+                <version>${logback-adapter.version}</version>
+            </dependency>
             <dependency>
                 <groupId>com.alibaba.csp</groupId>
                 <artifactId>sentinel-core</artifactId>
