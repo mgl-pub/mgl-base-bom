@@ -60,7 +60,7 @@
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.9.5</mybatis-flex.version>
+        <mybatis-flex.version>1.9.6</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.7</mybatis-plus.version>
 
