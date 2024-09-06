@@ -33,7 +33,7 @@
         <project.encode>UTF-8</project.encode>
         <revision>2024.9.1</revision>
         <mgl-boot.version>2024.6.21</mgl-boot.version>
-        <spring-boot.version>3.3.2</spring-boot.version>
+        <spring-boot.version>3.3.3</spring-boot.version>
         <spring-cloud.version>2023.0.3</spring-cloud.version>
         <spring-cloud-vault.version>4.1.3</spring-cloud-vault.version>
 
@@ -48,7 +48,7 @@
         <spring-context-support.version>6.1.5</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.3.2</spring-boot-admin.version>
+        <spring-boot-admin.version>3.3.3</spring-boot-admin.version>
 
         <hibernate.version>6.5.0.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
@@ -60,7 +60,7 @@
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.9.6</mybatis-flex.version>
+        <mybatis-flex.version>1.9.7</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.7</mybatis-plus.version>
 
@@ -87,22 +87,22 @@
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
-        <elasticsearch.version>8.14.1</elasticsearch.version>
+        <elasticsearch.version>8.15.1</elasticsearch.version>
         <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
-        <elasticsearch-rest-high.version>7.17.22</elasticsearch-rest-high.version>
+        <elasticsearch-rest-high.version>7.17.23</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
 
         <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.661</aws-java-sdk-s3.version>
+        <aws-java-sdk-s3.version>1.12.771</aws-java-sdk-s3.version>
 
         <software.amazon.awssdk.version>2.24.5</software.amazon.awssdk.version>
 
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.744</tencent.sms.version>
 
-        <sa-token.version>1.38.0</sa-token.version>
+        <sa-token.version>1.39.0</sa-token.version>
 
         <jakarta.mail.version>2.0.1</jakarta.mail.version>
         <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
@@ -111,12 +111,12 @@
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
 
         <!--        <mapstruct.version>1.5.5.Final</mapstruct.version>-->
-        <mapstruct.version>1.6.0.Beta2</mapstruct.version>
-        <mapstruct-plus.version>1.4.3</mapstruct-plus.version>
+        <mapstruct.version>1.6.0</mapstruct.version>
+        <mapstruct-plus.version>1.4.4</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <lombok.version>1.18.32</lombok.version>
-        <postgresql.version>42.7.3</postgresql.version>
+        <postgresql.version>42.7.4</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
@@ -125,7 +125,7 @@
         <pagehelper.version>6.1.0</pagehelper.version>
         <pagehelper-spring-boot-starter.version>2.1.0</pagehelper-spring-boot-starter.version>
 
-        <mybatis-flex-kotlin-extensions.version>1.0.7</mybatis-flex-kotlin-extensions.version>
+        <mybatis-flex-kotlin-extensions.version>1.1.2</mybatis-flex-kotlin-extensions.version>
 
 
         <!-- 一些插件版本 -->
@@ -154,9 +154,9 @@
         <springdoc-openapi-starter-common.version>2.5.0</springdoc-openapi-starter-common.version>
 
 
-        <postgis.version>2023.1.0</postgis.version>
+        <postgis.version>2024.1.0</postgis.version>
 
-        <waffle-jna.version>3.3.0</waffle-jna.version>
+        <waffle-jna.version>3.4.0</waffle-jna.version>
 
         <spring-ai.version>1.0.3</spring-ai.version>
     </properties>
