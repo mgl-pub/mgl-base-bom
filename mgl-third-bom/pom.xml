@@ -129,6 +129,8 @@
 
 
         <snail-job.version>1.1.2</snail-job.version>
+
+        <freemarker.version>2.3.33</freemarker.version>
     </properties>
 
     <dependencies>
@@ -138,6 +140,12 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>org.freemarker</groupId>
+                <artifactId>freemarker</artifactId>
+                <version>${freemarker.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>com.aizuda</groupId>
