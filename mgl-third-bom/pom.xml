@@ -131,6 +131,12 @@
         <snail-job.version>1.1.2</snail-job.version>
 
         <freemarker.version>2.3.33</freemarker.version>
+
+        <!-- 图片处理工具库 -->
+        <thumbnailator.version>0.4.20</thumbnailator.version>
+        <jave.version>3.5.0</jave.version>
+        <UserAgentUtils.version>1.21</UserAgentUtils.version>
+        <minio.version>8.5.12</minio.version>
     </properties>
 
     <dependencies>
@@ -140,6 +146,59 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>io.minio</groupId>
+                <artifactId>minio</artifactId>
+                <version>${minio.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>eu.bitwalker</groupId>
+                <artifactId>UserAgentUtils</artifactId>
+                <version>${UserAgentUtils.version}</version>
+            </dependency>
+
+
+            <!-- 音视频处理工具库 -->
+
+            <!-- this all jar -->
+            <dependency>
+                <groupId>ws.schild</groupId>
+                <artifactId>jave-all-deps</artifactId>
+                <version>${jave.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>ws.schild</groupId>
+                <artifactId>jave-core</artifactId>
+                <version>${jave.version}</version>
+            </dependency>
+
+            <!-- this for linux -->
+            <dependency>
+                <groupId>ws.schild</groupId>
+                <artifactId>jave-nativebin-linux64</artifactId>
+                <version>${jave.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>ws.schild</groupId>
+                <artifactId>jave-nativebin-win64</artifactId>
+                <version>${jave.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>ws.schild</groupId>
+                <artifactId>jave-nativebin-osx64</artifactId>
+                <version>${jave.version}</version>
+            </dependency>
+            <!-- 音视频处理工具库 end -->
+
+            <!-- 图片处理工具库 -->
+            <dependency>
+                <groupId>net.coobird</groupId>
+                <artifactId>thumbnailator</artifactId>
+                <version>${thumbnailator.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.freemarker</groupId>
