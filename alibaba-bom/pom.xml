@@ -33,8 +33,7 @@
         <spring-cloud-alibaba.version>2023.0.1.2</spring-cloud-alibaba.version>
         <!--        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>-->
         <!--        <dubbo.version>3.3.0-beta.1</dubbo.version>-->
-        <dubbo.version>3.2.15</dubbo.version>
-        <dubbo-beta.version>3.3.0-beta.5</dubbo-beta.version>
+        <dubbo.version>3.3.1</dubbo.version>
 
         <druid.version>1.2.23</druid.version>
 
@@ -42,19 +41,19 @@
         <sentinel.version>1.8.8</sentinel.version>
         <!--        <seata.version>1.6.1</seata.version>-->
         <seata.version>2.0.0</seata.version>
-        <nacos.client.version>2.4.1</nacos.client.version>
-        <!--        <nacos.client.version>2.3.3</nacos.client.version>-->
-        <dubbo-filter-seata.version>3.2.0</dubbo-filter-seata.version>
-        <!--        <nacos.client.version>2.2.1</nacos.client.version>-->
+        <nacos-client.version>2.4.3</nacos-client.version>
+        <!--        <nacos-client.version>2.3.3</nacos-client.version>-->
+        <dubbo-filter-seata.version>3.3.0</dubbo-filter-seata.version>
+        <!--        <nacos-client.version>2.2.1</nacos-client.version>-->
         <!--        <nacos.config.version>2.0.4</nacos.config.version>-->
         <!--<dubbo.version>3.1.0</dubbo.version>-->
 
-        <fastjson.version>2.0.52</fastjson.version>
+        <fastjson.version>2.0.53</fastjson.version>
         <!--<fastjson.version>1.2.83</fastjson.version>-->
         <fastjson2-graal.version>2.0.21.graal</fastjson2-graal.version>
-        <fastjson2.version>2.0.52</fastjson2.version>
+        <fastjson2.version>2.0.53</fastjson2.version>
 
-        <easyexcel.version>4.0.2</easyexcel.version>
+        <easyexcel.version>4.0.3</easyexcel.version>
 
         <alibaba-ttl.version>2.14.2</alibaba-ttl.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
@@ -118,12 +117,12 @@
             <dependency>
                 <groupId>com.alibaba.nacos</groupId>
                 <artifactId>nacos-client</artifactId>
-                <version>${nacos.client.version}</version>
+                <version>${nacos-client.version}</version>
             </dependency>
             <!--            <dependency>
                             <groupId>com.alibaba.nacos</groupId>
                             <artifactId>nacos-client</artifactId>
-                            <version>${nacos.client.version}</version>
+                            <version>${nacos-client.version}</version>
                         </dependency>
                         <dependency>
                             <groupId>com.alibaba.nacos</groupId>
