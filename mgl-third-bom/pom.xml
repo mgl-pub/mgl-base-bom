@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
-        <revision>2024.9.1</revision>
+        <revision>2024.10.26</revision>
 
 
         <sms4j.version>3.3.3</sms4j.version>
@@ -127,7 +127,7 @@
         <jsoup.version>1.18.1</jsoup.version>
 
 
-        <snail-job.version>1.1.2</snail-job.version>
+        <snail-job.version>1.2.0-beta2</snail-job.version>
 
         <freemarker.version>2.3.33</freemarker.version>
 

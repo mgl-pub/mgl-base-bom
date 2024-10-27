@@ -32,7 +32,7 @@
     </url>
 
     <properties>
-        <revision>2024.9.1</revision>
+        <revision>2024.10.26</revision>
         <resource.delimiter>@</resource.delimiter>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
