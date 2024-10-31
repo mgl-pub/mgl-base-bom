@@ -69,7 +69,7 @@
 
         <protobuf-java.version>4.29.0-RC1</protobuf-java.version>
 
-        <redisson.version>3.37.0</redisson.version>
+        <redisson.version>3.38.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 

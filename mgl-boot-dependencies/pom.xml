@@ -38,14 +38,14 @@
         <spring-cloud-vault.version>4.1.3</spring-cloud-vault.version>
 
         <java.version>21</java.version>
-        <kotlin.version>2.0.0</kotlin.version>
+        <kotlin.version>2.0.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>${project.encode}</project.build.sourceEncoding>
         <project.reporting.outputEncoding>${project.encode}</project.reporting.outputEncoding>
 
-        <spring-context-support.version>6.1.13</spring-context-support.version>
+        <spring-context-support.version>6.1.14</spring-context-support.version>
 
 
         <spring-boot-admin.version>3.3.4</spring-boot-admin.version>
@@ -54,15 +54,15 @@
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
         <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
 
-        <mysql.version>9.0.0</mysql.version>
+        <mysql.version>9.1.0</mysql.version>
 
         <mybatis.version>3.5.16</mybatis.version>
 
         <mybatis-boot-starter.version>3.0.3</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.9.7</mybatis-flex.version>
+        <mybatis-flex.version>1.9.9</mybatis-flex.version>
 
-        <mybatis-plus.version>3.5.8</mybatis-plus.version>
+        <mybatis-plus.version>3.5.9</mybatis-plus.version>
 
 
         <p6spy.version>3.9.1</p6spy.version>
@@ -87,9 +87,9 @@
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>7.4</logstash.version>
-        <elasticsearch.version>8.15.2</elasticsearch.version>
+        <elasticsearch.version>8.15.3</elasticsearch.version>
         <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
-        <elasticsearch-rest-high.version>7.17.23</elasticsearch-rest-high.version>
+        <elasticsearch-rest-high.version>7.17.25</elasticsearch-rest-high.version>
         <!--
                 <elasticsearch.version>7.14.0</elasticsearch.version>
         -->
