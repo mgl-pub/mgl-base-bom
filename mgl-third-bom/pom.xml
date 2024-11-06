@@ -136,6 +136,8 @@
         <jave.version>3.5.0</jave.version>
         <UserAgentUtils.version>1.21</UserAgentUtils.version>
         <minio.version>8.5.12</minio.version>
+
+        <jsqlparser.version>5.0</jsqlparser.version>
     </properties>
 
     <dependencies>
@@ -145,6 +147,12 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>com.github.jsqlparser</groupId>
+                <artifactId>jsqlparser</artifactId>
+                <version>${jsqlparser.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>io.minio</groupId>
