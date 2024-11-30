@@ -69,7 +69,7 @@
 
         <protobuf-java.version>4.29.0-RC1</protobuf-java.version>
 
-        <redisson.version>3.38.0</redisson.version>
+        <redisson.version>3.39.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
@@ -138,6 +138,9 @@
         <minio.version>8.5.12</minio.version>
 
         <jsqlparser.version>5.0</jsqlparser.version>
+
+        <webjars-locator-core.version>0.59</webjars-locator-core.version>
+        <element-plus.version>2.1.0</element-plus.version>
     </properties>
 
     <dependencies>
@@ -147,6 +150,18 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>org.webjars</groupId>
+                <artifactId>webjars-locator-core</artifactId>
+                <version>${webjars-locator-core.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.webjars.npm</groupId>
+                <artifactId>element-plus</artifactId>
+                <version>${element-plus.version}</version> <!-- 使用最新版本 -->
+            </dependency>
 
             <dependency>
                 <groupId>com.github.jsqlparser</groupId>
@@ -238,7 +253,6 @@
                 <artifactId>snail-job-client-job-core</artifactId>
                 <version>${snail-job.version}</version>
             </dependency>
-
 
 
             <!-- 统一 guava 版本 解决隐式漏洞问题 -->
