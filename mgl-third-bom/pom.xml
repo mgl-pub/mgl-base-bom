@@ -141,6 +141,8 @@
 
         <webjars-locator-core.version>0.59</webjars-locator-core.version>
         <element-plus.version>2.1.0</element-plus.version>
+
+        <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
     </properties>
 
     <dependencies>
@@ -150,6 +152,12 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>org.apache.lucene</groupId>
+                <artifactId>lucene-analyzers-icu</artifactId>
+                <version>${lucene-analyzers-icu.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.webjars</groupId>
