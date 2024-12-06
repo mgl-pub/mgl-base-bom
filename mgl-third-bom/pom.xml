@@ -143,6 +143,8 @@
         <element-plus.version>2.1.0</element-plus.version>
 
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
+
+        <fastexcel.version>1.0.0</fastexcel.version>
     </properties>
 
     <dependencies>
@@ -152,6 +154,12 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>cn.idev.excel</groupId>
+                <artifactId>fastexcel</artifactId>
+                <version>${fastexcel.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.apache.lucene</groupId>
