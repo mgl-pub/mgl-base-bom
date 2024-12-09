@@ -69,7 +69,7 @@
 
         <protobuf-java.version>4.29.0-RC1</protobuf-java.version>
 
-        <redisson.version>3.39.0</redisson.version>
+        <redisson.version>3.40.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
@@ -145,6 +145,8 @@
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
 
         <fastexcel.version>1.0.0</fastexcel.version>
+
+        <anyline.version>8.7.2-20241125</anyline.version>
     </properties>
 
     <dependencies>
@@ -154,6 +156,24 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <dependency>
+                <groupId>org.anyline</groupId>
+                <artifactId>anyline-core</artifactId>
+                <version>${anyline.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.anyline</groupId>
+                <artifactId>anyline-data-jdbc-mysql</artifactId>
+                <version>${anyline.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.anyline</groupId>
+                <artifactId>anyline-environment-spring-data-jdbc</artifactId>
+                <version>${anyline.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>cn.idev.excel</groupId>
@@ -312,14 +332,10 @@
 
             <dependency>
                 <groupId>org.flowable</groupId>
-                <artifactId>flowable-engine</artifactId>
+                <artifactId>flowable-bom</artifactId>
                 <version>${flowable.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.flowable</groupId>
-                <artifactId>flowable-spring-boot-starter</artifactId>
-                <version>${flowable.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
             </dependency>
 
             <dependency>

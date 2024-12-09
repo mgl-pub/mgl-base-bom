@@ -48,7 +48,7 @@
         <spring-context-support.version>6.1.14</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.3.4</spring-boot-admin.version>
+        <spring-boot-admin.version>3.4.1</spring-boot-admin.version>
 
         <hibernate.version>6.6.1.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
@@ -823,10 +823,28 @@
             </dependency>
 
             <dependency>
-                <groupId>org.elasticsearch.client</groupId>
-                <artifactId>elasticsearch-rest-high-level-client</artifactId>
-                <version>${elasticsearch-rest-high.version}</version>
+                <groupId>co.elastic.clients</groupId>
+                <artifactId>elasticsearch-java</artifactId>
+                <version>${elasticsearch.version}</version>
+<!--                <exclusions>
+                    <exclusion>
+                        <groupId>org.elasticsearch.client</groupId>
+                        <artifactId>elasticsearch-rest-client</artifactId>
+                    </exclusion>
+                </exclusions>-->
             </dependency>
+
+            <dependency>
+                <groupId>org.elasticsearch.client</groupId>
+                <artifactId>elasticsearch-rest-client</artifactId>
+                <version>${elasticsearch.version}</version>
+            </dependency>
+
+            <!--   官方弃用         <dependency>
+                            <groupId>org.elasticsearch.client</groupId>
+                            <artifactId>elasticsearch-rest-high-level-client</artifactId>
+                            <version>${elasticsearch-rest-high.version}</version>
+                        </dependency>-->
 
             <!--            <dependency>
                             <groupId>com.tencentcloudapi</groupId>
