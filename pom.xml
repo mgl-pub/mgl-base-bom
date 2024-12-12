@@ -60,6 +60,8 @@
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
+
+        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
         <!-- end -->
     </properties>
     <description>
@@ -228,11 +230,28 @@
                         </goals>
                     </execution>
                 </executions>
+                <configuration>
+                    <gpgArguments>
+                        <arg>--batch</arg>
+                        <arg>--pinentry-mode</arg>
+                        <arg>loopback</arg>
+                    </gpgArguments>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.sonatype.central</groupId>
+                <artifactId>central-publishing-maven-plugin</artifactId>
+                <version>${central-publishing-maven-plugin.version}</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <publishingServerId>central</publishingServerId>
+                    <autoPublish>true</autoPublish>
+                </configuration>
             </plugin>
         </plugins>
     </build>
 
-    <distributionManagement>
+<!--    <distributionManagement>
         <repository>
             <id>oss</id>
             <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2</url>
@@ -242,5 +261,5 @@
             <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
         </snapshotRepository>
         <downloadUrl>https://s01.oss.sonatype.org/content/groups/public</downloadUrl>
-    </distributionManagement>
+    </distributionManagement>-->
 </project>

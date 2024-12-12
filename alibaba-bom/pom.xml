@@ -34,7 +34,7 @@
         <!--        <spring-cloud-alibaba.version>2022.0.0.0</spring-cloud-alibaba.version>-->
         <!--        <dubbo.version>3.3.0-beta.1</dubbo.version>-->
         <dubbo.version>3.3.2</dubbo.version>
-<!--        <dubbo.version>3.2.16</dubbo.version>-->
+        <!--        <dubbo.version>3.2.16</dubbo.version>-->
 
         <druid.version>1.2.23</druid.version>
 
@@ -89,6 +89,8 @@
 
 
         <logback-adapter.version>1.1.1</logback-adapter.version>
+
+        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
 
     </properties>
     <url>https://mgl.tech</url>
@@ -414,32 +416,24 @@
                         </goals>
                     </execution>
                 </executions>
+                <configuration>
+                    <gpgArguments>
+                        <arg>--batch</arg>
+                        <arg>--pinentry-mode</arg>
+                        <arg>loopback</arg>
+                    </gpgArguments>
+                </configuration>
             </plugin>
-
-            <!--
-                        <plugin>
-                            <groupId>org.simplify4u.plugins</groupId>
-                            <artifactId>sign-maven-plugin</artifactId>
-                            <version>1.1.0</version>
-                            <executions>
-                                <execution>
-                                    <goals>
-                                        <goal>sign</goal>
-                                    </goals>
-                                </execution>
-                            </executions>
-                        </plugin>-->
+            <plugin>
+                <groupId>org.sonatype.central</groupId>
+                <artifactId>central-publishing-maven-plugin</artifactId>
+                <version>${central-publishing-maven-plugin.version}</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <publishingServerId>central</publishingServerId>
+                    <autoPublish>true</autoPublish>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
-    <distributionManagement>
-        <repository>
-            <id>oss</id>
-            <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2</url>
-        </repository>
-        <snapshotRepository>
-            <id>oss</id>
-            <url>https://s01.oss.sonatype.org/content/repositories/snapshots</url>
-        </snapshotRepository>
-        <downloadUrl>https://s01.oss.sonatype.org/content/groups/public</downloadUrl>
-    </distributionManagement>
 </project>
