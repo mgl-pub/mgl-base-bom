@@ -31,8 +31,8 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2024.12.13</revision>
-        <mgl-boot.version>2024.10.26</mgl-boot.version>
+        <revision>2025.1.0</revision>
+        <mgl-boot.version>2025.1.0</mgl-boot.version>
         <spring-boot.version>3.4.0</spring-boot.version>
         <spring-cloud.version>2024.0.0</spring-cloud.version>
         <spring-cloud-vault.version>4.2.0</spring-cloud-vault.version>
@@ -427,13 +427,13 @@
                         </goals>
                     </execution>
                 </executions>
-                <configuration>
+<!--                <configuration>
                     <gpgArguments>
-                        <arg>--batch</arg>
-                        <arg>--pinentry-mode</arg>
+                        <arg>&#45;&#45;batch</arg>
+                        <arg>&#45;&#45;pinentry-mode</arg>
                         <arg>loopback</arg>
                     </gpgArguments>
-                </configuration>
+                </configuration>-->
             </plugin>
             <plugin>
                 <groupId>org.sonatype.central</groupId>

@@ -32,7 +32,7 @@
     </url>
 
     <properties>
-        <revision>2024.12.13</revision>
+        <revision>2025.1.0</revision>
         <resource.delimiter>@</resource.delimiter>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -230,13 +230,13 @@
                         </goals>
                     </execution>
                 </executions>
-                <configuration>
+<!--                <configuration>
                     <gpgArguments>
-                        <arg>--batch</arg>
-                        <arg>--pinentry-mode</arg>
+                        <arg>&#45;&#45;batch</arg>
+                        <arg>&#45;&#45;pinentry-mode</arg>
                         <arg>loopback</arg>
                     </gpgArguments>
-                </configuration>
+                </configuration>-->
             </plugin>
             <plugin>
                 <groupId>org.sonatype.central</groupId>
