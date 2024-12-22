@@ -79,6 +79,13 @@
         <dependencies>
             <dependency>
                 <groupId>tech.mgl</groupId>
+                <artifactId>alibaba-bom</artifactId>
+                <version>${revision}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>tech.mgl</groupId>
                 <artifactId>mgl-base-dependencies</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
@@ -87,13 +94,6 @@
             <dependency>
                 <groupId>tech.mgl</groupId>
                 <artifactId>mgl-boot-dependencies</artifactId>
-                <version>${revision}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-            <dependency>
-                <groupId>tech.mgl</groupId>
-                <artifactId>alibaba-bom</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>

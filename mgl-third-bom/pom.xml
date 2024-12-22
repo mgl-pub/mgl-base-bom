@@ -43,7 +43,7 @@
 
 
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
-        <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
+        <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
         <revision>2025.1.0</revision>
 
 
@@ -67,9 +67,9 @@
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
         <guava.version>33.3.1-jre</guava.version>
 
-        <protobuf-java.version>4.29.0-RC1</protobuf-java.version>
+        <protobuf-java.version>4.29.2</protobuf-java.version>
 
-        <redisson.version>3.40.0</redisson.version>
+        <redisson.version>3.40.2</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
