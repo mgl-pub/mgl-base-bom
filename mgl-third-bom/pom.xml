@@ -69,7 +69,7 @@
 
         <protobuf-java.version>4.29.2</protobuf-java.version>
 
-        <redisson.version>3.40.2</redisson.version>
+        <redisson.version>3.41.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
@@ -103,9 +103,10 @@
         <org.eclipse.jgit.version>6.9.0.202403050737-r</org.eclipse.jgit.version>
         <!--  6.8.0.202311291450-r-->
 
-        <HikariCP.version>6.0.0</HikariCP.version>
+        <HikariCP.version>6.2.1</HikariCP.version>
 
-        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>
+        <hibernate-hikaricp.version>7.0.0.Beta3</hibernate-hikaricp.version>
+<!--        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>-->
 
         <caffeine.version>3.1.8</caffeine.version>
         <oshi.version>6.6.5</oshi.version>
@@ -129,13 +130,13 @@
 
         <snail-job.version>1.2.0</snail-job.version>
 
-        <freemarker.version>2.3.33</freemarker.version>
+        <freemarker.version>2.3.34</freemarker.version>
 
         <!-- 图片处理工具库 -->
         <thumbnailator.version>0.4.20</thumbnailator.version>
         <jave.version>3.5.0</jave.version>
         <UserAgentUtils.version>1.21</UserAgentUtils.version>
-        <minio.version>8.5.12</minio.version>
+        <minio.version>8.5.14</minio.version>
 
         <jsqlparser.version>5.0</jsqlparser.version>
 
@@ -145,9 +146,10 @@
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
 
         <fastexcel.version>1.0.0</fastexcel.version>
-
         <anyline.version>8.7.2-20241125</anyline.version>
         <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
+
+        <icu4j.version>76.1</icu4j.version>
     </properties>
 
     <dependencies>
@@ -157,6 +159,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>com.ibm.icu</groupId>
+                <artifactId>icu4j</artifactId>
+                <version>${icu4j.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>org.sonatype.central</groupId>
                 <artifactId>central-publishing-maven-plugin</artifactId>

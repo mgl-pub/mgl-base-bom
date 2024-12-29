@@ -44,7 +44,7 @@
         <seata.version>2.2.0</seata.version>
         <nacos-client.version>2.4.3</nacos-client.version>
         <!--        <nacos-client.version>2.3.3</nacos-client.version>-->
-        <dubbo-filter-seata.version>3.3.0</dubbo-filter-seata.version>
+        <dubbo-filter-seata.version>3.3.1</dubbo-filter-seata.version>
         <!--        <nacos-client.version>2.2.1</nacos-client.version>-->
         <!--        <nacos.config.version>2.0.4</nacos.config.version>-->
         <!--<dubbo.version>3.1.0</dubbo.version>-->

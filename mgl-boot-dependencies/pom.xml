@@ -52,7 +52,8 @@
 
         <hibernate.version>6.6.1.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
-        <hibernate-validator.version>8.0.1.Final</hibernate-validator.version>
+<!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
+        <hibernate-validator.version>9.0.0.CR1</hibernate-validator.version>
 
         <mysql.version>9.1.0</mysql.version>
 
@@ -60,7 +61,7 @@
 
         <mybatis-boot-starter.version>3.0.4</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.10.3</mybatis-flex.version>
+        <mybatis-flex.version>1.10.4</mybatis-flex.version>
 
         <mybatis-plus.version>3.5.9</mybatis-plus.version>
 
