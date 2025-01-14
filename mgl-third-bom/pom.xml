@@ -69,7 +69,7 @@
 
         <protobuf-java.version>4.29.2</protobuf-java.version>
 
-        <redisson.version>3.41.0</redisson.version>
+        <redisson.version>3.43.0</redisson.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
@@ -146,7 +146,7 @@
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
 
         <fastexcel.version>1.0.0</fastexcel.version>
-        <anyline.version>8.7.2-20241125</anyline.version>
+        <anyline.version>8.7.2-20250110</anyline.version>
         <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
 
         <icu4j.version>76.1</icu4j.version>
@@ -194,9 +194,16 @@
 
             <dependency>
                 <groupId>org.anyline</groupId>
+                <artifactId>anyline-data-jdbc-postgresql</artifactId>
+                <version>${anyline.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.anyline</groupId>
                 <artifactId>anyline-environment-spring-data-jdbc</artifactId>
                 <version>${anyline.version}</version>
             </dependency>
+
 
             <dependency>
                 <groupId>cn.idev.excel</groupId>
