@@ -74,9 +74,9 @@
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.21</swagger.core.version>
-        <springdoc.version>1.8.0</springdoc.version>
-        <springdoc-starter.version>2.5.0</springdoc-starter.version>
+        <swagger.core.version>2.2.28</swagger.core.version>
+        <springdoc-openapi.version>2.8.3</springdoc-openapi.version>
+        <springdoc-openapi-starter.version>2.8.3</springdoc-openapi-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
@@ -151,9 +151,6 @@
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
         <!-- end -->
-
-        <springdoc-openapi-starter-common.version>2.5.0</springdoc-openapi-starter-common.version>
-
 
         <postgis.version>2024.1.0</postgis.version>
 
@@ -531,12 +528,6 @@
             </dependency>
 
             <dependency>
-                <groupId>org.springdoc</groupId>
-                <artifactId>springdoc-openapi-starter-common</artifactId>
-                <version>${springdoc-openapi-starter-common.version}</version>
-            </dependency>
-
-            <dependency>
                 <groupId>tech.powerjob</groupId>
                 <artifactId>powerjob</artifactId>
                 <version>${powerjob-beta.version}</version>
@@ -795,25 +786,31 @@
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-                <version>${springdoc-starter.version}</version>
+                <version>${springdoc-openapi-starter.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
-                <version>${springdoc-starter.version}</version>
+                <version>${springdoc-openapi-starter.version}</version>
             </dependency>
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-common</artifactId>
+                <version>${springdoc-openapi-starter.version}</version>
+            </dependency>
+
 
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-webmvc-core</artifactId>
-                <version>${springdoc.version}</version>
+                <version>${springdoc-openapi.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-javadoc</artifactId>
-                <version>${springdoc.version}</version>
+                <version>${springdoc-openapi.version}</version>
             </dependency>
 
             <!-- logstash -->
