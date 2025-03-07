@@ -46,42 +46,29 @@
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
         <revision>2025.1.0</revision>
 
-
-        <sms4j.version>3.3.3</sms4j.version>
         <jpay.version>2.9.11</jpay.version>
         <json.version>20231013</json.version>
-
-        <justauth.version>1.16.6</justauth.version>
-        <justauth-spring-boot-starter.version>1.3.2</justauth-spring-boot-starter.version>
 
         <bouncycastle.version>1.78</bouncycastle.version>
 
         <snakeyaml.version>2.3</snakeyaml.version>
-
-        <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
-        <easy-es.version>2.0.0</easy-es.version>
-
-        <hutool.version>5.8.32</hutool.version>
-
 
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
         <guava.version>33.3.1-jre</guava.version>
 
         <protobuf-java.version>4.29.2</protobuf-java.version>
 
-        <redisson.version>3.43.0</redisson.version>
-
         <okhttp.version>4.12.0</okhttp.version>
 
 
         <!--apache start-->
         <commons-compress.version>1.27.1</commons-compress.version>
-        <commons-io.version>2.17.0</commons-io.version>
+        <commons-io.version>2.18.0</commons-io.version>
         <commons-codec.version>1.17.1</commons-codec.version>
         <commons-exec.version>1.4.0</commons-exec.version>
         <commons-fileupload2.version>2.0.0-M2</commons-fileupload2.version>
         <commons-lang3.version>3.17.0</commons-lang3.version>
-        <commons-text.version>1.12.0</commons-text.version>
+        <commons-text.version>1.13.0</commons-text.version>
         <commons-email.version>1.6.0</commons-email.version>
         <commons-crypto.version>1.2.0</commons-crypto.version>
         <commons-csv.version>1.12.0</commons-csv.version>
@@ -106,16 +93,16 @@
         <HikariCP.version>6.2.1</HikariCP.version>
 
         <hibernate-hikaricp.version>7.0.0.Beta3</hibernate-hikaricp.version>
-<!--        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>-->
+        <!--        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>-->
 
-        <caffeine.version>3.1.8</caffeine.version>
-        <oshi.version>6.6.5</oshi.version>
+
+        <oshi.version>6.7.0</oshi.version>
 
         <jjwt.version>0.12.6</jjwt.version>
 
-        <aws.sdk.version>2.28.21</aws.sdk.version>
+        <aws.sdk.version>2.30.35</aws.sdk.version>
 
-        <aws.crt.version>0.31.3</aws.crt.version>
+        <aws.crt.version>0.36.1</aws.crt.version>
 
         <zxing.version>3.5.3</zxing.version>
 
@@ -127,9 +114,6 @@
 
         <jsoup.version>1.18.1</jsoup.version>
 
-
-        <snail-job.version>1.2.0</snail-job.version>
-
         <freemarker.version>2.3.34</freemarker.version>
 
         <!-- 图片处理工具库 -->
@@ -138,21 +122,22 @@
         <UserAgentUtils.version>1.21</UserAgentUtils.version>
         <minio.version>8.5.14</minio.version>
 
-        <jsqlparser.version>5.0</jsqlparser.version>
+        <jsqlparser.version>5.1</jsqlparser.version>
 
         <webjars-locator-core.version>0.59</webjars-locator-core.version>
         <element-plus.version>2.1.0</element-plus.version>
 
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
 
-        <fastexcel.version>1.0.0</fastexcel.version>
-        <anyline.version>8.7.2-20250110</anyline.version>
-        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
 
         <icu4j.version>76.1</icu4j.version>
 
 
         <logback-core.version>1.5.15</logback-core.version>
+
+
+        <slf4j-bom.version>2.0.16</slf4j-bom.version>
     </properties>
 
     <dependencies>
@@ -162,6 +147,11 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.slf4j</groupId>
+                <artifactId>slf4j-bom</artifactId>
+                <version>${slf4j-bom.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>ch.qos.logback</groupId>
@@ -179,36 +169,6 @@
                 <groupId>org.sonatype.central</groupId>
                 <artifactId>central-publishing-maven-plugin</artifactId>
                 <version>${central-publishing-maven-plugin.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>org.anyline</groupId>
-                <artifactId>anyline-core</artifactId>
-                <version>${anyline.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.anyline</groupId>
-                <artifactId>anyline-data-jdbc-mysql</artifactId>
-                <version>${anyline.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.anyline</groupId>
-                <artifactId>anyline-data-jdbc-postgresql</artifactId>
-                <version>${anyline.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.anyline</groupId>
-                <artifactId>anyline-environment-spring-data-jdbc</artifactId>
-                <version>${anyline.version}</version>
-            </dependency>
-
-
-            <dependency>
-                <groupId>cn.idev.excel</groupId>
-                <artifactId>fastexcel</artifactId>
-                <version>${fastexcel.version}</version>
             </dependency>
 
             <dependency>
@@ -293,33 +253,6 @@
                 <artifactId>freemarker</artifactId>
                 <version>${freemarker.version}</version>
             </dependency>
-
-            <dependency>
-                <groupId>com.aizuda</groupId>
-                <artifactId>snail-job-server-starter</artifactId>
-                <version>${snail-job.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.aizuda</groupId>
-                <artifactId>snail-job-client-starter</artifactId>
-                <version>${snail-job.version}</version>
-            </dependency>
-
-            <!-- snail-job 重试相关依赖 -->
-            <dependency>
-                <groupId>com.aizuda</groupId>
-                <artifactId>snail-job-client-retry-core</artifactId>
-                <version>${snail-job.version}</version>
-            </dependency>
-
-            <!-- snail-job 客户端核心依赖 -->
-            <dependency>
-                <groupId>com.aizuda</groupId>
-                <artifactId>snail-job-client-job-core</artifactId>
-                <version>${snail-job.version}</version>
-            </dependency>
-
 
             <!-- 统一 guava 版本 解决隐式漏洞问题 -->
             <dependency>
@@ -429,13 +362,6 @@
                 <groupId>com.github.oshi</groupId>
                 <artifactId>oshi-core</artifactId>
                 <version>${oshi.version}</version>
-            </dependency>
-
-            <!-- caffeine缓存 -->
-            <dependency>
-                <groupId>com.github.ben-manes.caffeine</groupId>
-                <artifactId>caffeine</artifactId>
-                <version>${caffeine.version}</version>
             </dependency>
 
             <!-- hikaricp for hibernate-->
@@ -566,14 +492,6 @@
                 <version>${okhttp.version}</version>
             </dependency>
 
-
-            <!--redisson-->
-            <dependency>
-                <groupId>org.redisson</groupId>
-                <artifactId>redisson-spring-boot-starter</artifactId>
-                <version>${redisson.version}</version>
-            </dependency>
-
             <dependency>
                 <groupId>com.google.protobuf</groupId>
                 <artifactId>protobuf-java</artifactId>
@@ -596,20 +514,6 @@
                 <artifactId>poi-ooxml</artifactId>
                 <version>${poi.version}</version>
             </dependency>
-            <!-- hutool 的依赖配置-->
-            <dependency>
-                <groupId>cn.hutool</groupId>
-                <artifactId>hutool-bom</artifactId>
-                <version>${hutool.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-
-            <dependency>
-                <groupId>org.dromara.easy-es</groupId>
-                <artifactId>easy-es-boot-starter</artifactId>
-                <version>${easy-es.version}</version>
-            </dependency>
 
             <dependency>
                 <groupId>org.yaml</groupId>
@@ -629,44 +533,10 @@
                 <version>${bouncycastle.version}</version>
             </dependency>
 
-
-            <!--短信sms4j-->
-            <dependency>
-                <groupId>org.dromara.sms4j</groupId>
-                <artifactId>sms4j-spring-boot-starter</artifactId>
-                <version>${sms4j.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.dromara.sms4j</groupId>
-                <artifactId>sms4j-Email-core</artifactId>
-                <version>${sms4j.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.dromara.sms4j</groupId>
-                <artifactId>sms4j-email-jakarta-core</artifactId>
-                <version>${sms4j.version}</version>
-            </dependency>
-
             <dependency>
                 <groupId>org.json</groupId>
                 <artifactId>json</artifactId>
                 <version>${json.version}</version>
-            </dependency>
-
-
-            <!-- JustAuth 的依赖配置-->
-            <dependency>
-                <groupId>me.zhyd.oauth</groupId>
-                <artifactId>JustAuth</artifactId>
-                <version>${justauth.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>com.xkcoding</groupId>
-                <artifactId>justauth-spring-boot-starter</artifactId>
-                <version>${justauth-spring-boot-starter.version}</version>
             </dependency>
 
             <dependency>

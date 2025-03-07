@@ -61,7 +61,7 @@
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
 
-        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
         <!-- end -->
     </properties>
     <description>
@@ -73,6 +73,7 @@
         <module>mgl-base-dependencies</module>
         <module>alibaba-bom</module>
         <module>mgl-third-bom</module>
+        <module>mgl-domestic-bom</module>
     </modules>
 
     <dependencyManagement>
@@ -101,6 +102,13 @@
             <dependency>
                 <groupId>tech.mgl</groupId>
                 <artifactId>mgl-third-bom</artifactId>
+                <version>${revision}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>tech.mgl</groupId>
+                <artifactId>mgl-domestic-bom</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>

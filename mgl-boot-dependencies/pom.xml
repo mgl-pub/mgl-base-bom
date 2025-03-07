@@ -33,12 +33,12 @@
         <project.encode>UTF-8</project.encode>
         <revision>2025.1.0</revision>
         <mgl-boot.version>2025.1.0</mgl-boot.version>
-        <spring-boot.version>3.4.1</spring-boot.version>
+        <spring-boot.version>3.4.3</spring-boot.version>
         <spring-cloud.version>2024.0.0</spring-cloud.version>
         <spring-cloud-vault.version>4.2.0</spring-cloud-vault.version>
 
         <java.version>21</java.version>
-        <kotlin.version>2.0.21</kotlin.version>
+        <kotlin.version>2.1.0</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -48,22 +48,22 @@
         <spring-context-support.version>6.2.1</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.4.1</spring-boot-admin.version>
+        <spring-boot-admin.version>3.4.3</spring-boot-admin.version>
 
         <hibernate.version>6.6.1.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
 <!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
         <hibernate-validator.version>9.0.0.CR1</hibernate-validator.version>
 
-        <mysql.version>9.1.0</mysql.version>
+        <mysql.version>9.2.0</mysql.version>
 
-        <mybatis.version>3.5.17</mybatis.version>
+        <mybatis.version>3.5.19</mybatis.version>
 
         <mybatis-boot-starter.version>3.0.4</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.10.4</mybatis-flex.version>
+        <mybatis-flex.version>1.10.8</mybatis-flex.version>
 
-        <mybatis-plus.version>3.5.9</mybatis-plus.version>
+        <mybatis-plus.version>3.5.10.1</mybatis-plus.version>
 
 
         <p6spy.version>3.9.1</p6spy.version>
@@ -75,8 +75,8 @@
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
         <swagger.core.version>2.2.28</swagger.core.version>
-        <springdoc-openapi.version>2.8.3</springdoc-openapi.version>
-        <springdoc-openapi-starter.version>2.8.3</springdoc-openapi-starter.version>
+        <springdoc-openapi.version>2.8.5</springdoc-openapi.version>
+        <springdoc-openapi-starter.version>2.8.5</springdoc-openapi-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
@@ -158,7 +158,7 @@
 
         <spring-ai.version>1.0.3</spring-ai.version>
 
-        <central-publishing-maven-plugin.version>0.6.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
     </properties>
 
     <build>
