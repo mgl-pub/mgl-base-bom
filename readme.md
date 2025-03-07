@@ -5,7 +5,7 @@
 <dependency>
     <groupId>tech.mgl</groupId>
     <artifactId>mgl-base-pom</artifactId>
-    <version>1.0.0</version>
+    <version>2025.1.0</version>
     <scope>import</scope>
     <type>pom</type>
 </dependency>
