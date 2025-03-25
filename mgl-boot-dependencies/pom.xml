@@ -33,7 +33,7 @@
         <project.encode>UTF-8</project.encode>
         <revision>2025.1.0</revision>
         <mgl-boot.version>2025.1.0</mgl-boot.version>
-        <spring-boot.version>3.4.3</spring-boot.version>
+        <spring-boot.version>3.4.4</spring-boot.version>
         <spring-cloud.version>2024.0.0</spring-cloud.version>
         <spring-cloud-vault.version>4.2.0</spring-cloud-vault.version>
 
@@ -48,7 +48,7 @@
         <spring-context-support.version>6.2.1</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.4.3</spring-boot-admin.version>
+        <spring-boot-admin.version>3.4.5</spring-boot-admin.version>
 
         <hibernate.version>6.6.1.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->

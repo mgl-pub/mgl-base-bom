@@ -40,9 +40,9 @@
 
         <!-- alibaba -->
         <sentinel.version>1.8.8</sentinel.version>
-        <!--        <seata.version>1.6.1</seata.version>-->
-        <seata.version>2.2.0</seata.version>
-        <nacos-client.version>2.4.3</nacos-client.version>
+        <seata.version>2.3.0</seata.version>
+<!--        <seata.version>2.2.0</seata.version>-->
+        <nacos-client.version>2.5.1</nacos-client.version>
         <!--        <nacos-client.version>2.3.3</nacos-client.version>-->
         <dubbo-filter-seata.version>3.3.1</dubbo-filter-seata.version>
         <!--        <nacos-client.version>2.2.1</nacos-client.version>-->
