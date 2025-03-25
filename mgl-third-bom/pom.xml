@@ -90,13 +90,13 @@
         <org.eclipse.jgit.version>6.9.0.202403050737-r</org.eclipse.jgit.version>
         <!--  6.8.0.202311291450-r-->
 
-        <HikariCP.version>6.2.1</HikariCP.version>
+        <HikariCP.version>6.3.0</HikariCP.version>
 
-        <hibernate-hikaricp.version>7.0.0.Beta3</hibernate-hikaricp.version>
+        <hibernate-hikaricp.version>7.0.0.Beta5</hibernate-hikaricp.version>
         <!--        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>-->
 
 
-        <oshi.version>6.7.0</oshi.version>
+        <oshi.version>6.8.0</oshi.version>
 
         <jjwt.version>0.12.6</jjwt.version>
 
@@ -112,7 +112,7 @@
 
         <pdfbox.version>3.0.3</pdfbox.version>
 
-        <jsoup.version>1.18.1</jsoup.version>
+        <jsoup.version>1.19.1</jsoup.version>
 
         <freemarker.version>2.3.34</freemarker.version>
 
@@ -137,7 +137,7 @@
         <logback-core.version>1.5.15</logback-core.version>
 
 
-        <slf4j-bom.version>2.0.16</slf4j-bom.version>
+        <slf4j-bom.version>2.0.17</slf4j-bom.version>
     </properties>
 
     <dependencies>

@@ -34,8 +34,8 @@
         <revision>2025.1.0</revision>
         <mgl-boot.version>2025.1.0</mgl-boot.version>
         <spring-boot.version>3.4.4</spring-boot.version>
-        <spring-cloud.version>2024.0.0</spring-cloud.version>
-        <spring-cloud-vault.version>4.2.0</spring-cloud-vault.version>
+        <spring-cloud.version>2024.0.1</spring-cloud.version>
+        <spring-cloud-vault.version>4.2.1</spring-cloud-vault.version>
 
         <java.version>21</java.version>
         <kotlin.version>2.1.0</kotlin.version>
@@ -50,7 +50,7 @@
 
         <spring-boot-admin.version>3.4.5</spring-boot-admin.version>
 
-        <hibernate.version>6.6.1.Final</hibernate.version>
+        <hibernate.version>6.6.11.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
 <!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
         <hibernate-validator.version>9.0.0.CR1</hibernate-validator.version>
@@ -61,9 +61,9 @@
 
         <mybatis-boot-starter.version>3.0.4</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.10.8</mybatis-flex.version>
+        <mybatis-flex.version>1.10.9</mybatis-flex.version>
 
-        <mybatis-plus.version>3.5.10.1</mybatis-plus.version>
+        <mybatis-plus.version>3.5.11</mybatis-plus.version>
 
 
         <p6spy.version>3.9.1</p6spy.version>
@@ -74,20 +74,20 @@
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.28</swagger.core.version>
-        <springdoc-openapi.version>2.8.5</springdoc-openapi.version>
-        <springdoc-openapi-starter.version>2.8.5</springdoc-openapi-starter.version>
+        <swagger.core.version>2.2.29</swagger.core.version>
+        <springdoc-openapi.version>2.8.6</springdoc-openapi.version>
+        <springdoc-openapi-starter.version>2.8.6</springdoc-openapi-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
 
 
-        <xxl-job.version>2.4.0</xxl-job.version>
-        <powerjob.version>4.3.6</powerjob.version>
+        <xxl-job.version>3.0.0</xxl-job.version>
+        <powerjob.version>5.1.1</powerjob.version>
         <powerjob-beta.version>5.0.1-beta</powerjob-beta.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
-        <logstash.version>7.4</logstash.version>
+        <logstash.version>8.0</logstash.version>
         <elasticsearch.version>8.17.3</elasticsearch.version>
         <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
         <elasticsearch-rest-high.version>7.17.28</elasticsearch-rest-high.version>
@@ -110,11 +110,11 @@
 
         <!--        <mapstruct.version>1.5.5.Final</mapstruct.version>-->
         <mapstruct.version>1.6.3</mapstruct.version>
-        <mapstruct-plus.version>1.4.6</mapstruct-plus.version>
+        <mapstruct-plus.version>1.4.8</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
         <lombok.version>1.18.36</lombok.version>
-        <postgresql.version>42.7.4</postgresql.version>
+        <postgresql.version>42.7.5</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
         <oracle-jdbc10.version>23.3.0.23.09</oracle-jdbc10.version>
@@ -123,7 +123,7 @@
         <pagehelper.version>6.1.0</pagehelper.version>
         <pagehelper-spring-boot-starter.version>2.1.0</pagehelper-spring-boot-starter.version>
 
-        <mybatis-flex-kotlin-extensions.version>1.1.2</mybatis-flex-kotlin-extensions.version>
+        <mybatis-flex-kotlin-extensions.version>1.1.3</mybatis-flex-kotlin-extensions.version>
 
 
         <!-- 一些插件版本 -->
@@ -151,7 +151,7 @@
 
         <postgis.version>2024.1.0</postgis.version>
 
-        <waffle-jna.version>3.5.0</waffle-jna.version>
+        <waffle-jna.version>3.5.1</waffle-jna.version>
 
         <spring-ai.version>1.0.3</spring-ai.version>
 
