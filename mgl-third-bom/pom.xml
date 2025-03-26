@@ -44,7 +44,7 @@
 
         <flatten-maven-plugin.version>1.7.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
-        <revision>2025.1.0</revision>
+        <revision>2025.1.1</revision>
 
         <jpay.version>2.9.11</jpay.version>
         <json.version>20231013</json.version>

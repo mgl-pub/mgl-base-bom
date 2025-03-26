@@ -31,7 +31,7 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2025.1.0</revision>
+        <revision>2025.1.1</revision>
         <mgl-boot.version>2025.1.0</mgl-boot.version>
         <spring-boot.version>3.4.4</spring-boot.version>
         <spring-cloud.version>2024.0.1</spring-cloud.version>
