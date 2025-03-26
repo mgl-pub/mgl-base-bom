@@ -32,7 +32,7 @@
     <properties>
         <project.encode>UTF-8</project.encode>
         <revision>2025.1.1</revision>
-        <mgl-boot.version>2025.1.0</mgl-boot.version>
+        <mgl-boot.version>2025.1.1</mgl-boot.version>
         <spring-boot.version>3.4.4</spring-boot.version>
         <spring-cloud.version>2024.0.1</spring-cloud.version>
         <spring-cloud-vault.version>4.2.1</spring-cloud-vault.version>
