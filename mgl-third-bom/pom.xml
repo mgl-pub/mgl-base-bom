@@ -49,7 +49,8 @@
         <jpay.version>2.9.11</jpay.version>
         <json.version>20231013</json.version>
 
-        <bouncycastle.version>1.78</bouncycastle.version>
+        <bouncycastle.version>1.80</bouncycastle.version>
+        <bcprov-jdk15on.version>1.70</bcprov-jdk15on.version>
 
         <snakeyaml.version>2.3</snakeyaml.version>
 
@@ -138,6 +139,8 @@
 
 
         <slf4j-bom.version>2.0.17</slf4j-bom.version>
+
+        <itextpdf.version>9.1.0</itextpdf.version>
     </properties>
 
     <dependencies>
@@ -147,6 +150,16 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>com.itextpdf</groupId>
+                <artifactId>kernel</artifactId>
+                <version>${itextpdf.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.itextpdf</groupId>
+                <artifactId>io</artifactId>
+                <version>${itextpdf.version}</version>
+            </dependency>
             <dependency>
                 <groupId>org.slf4j</groupId>
                 <artifactId>slf4j-bom</artifactId>
@@ -537,6 +550,12 @@
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcprov-jdk18on</artifactId>
                 <version>${bouncycastle.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.bouncycastle</groupId>
+                <artifactId>bcprov-jdk15on</artifactId>
+                <version>${bcprov-jdk15on.version}</version>
             </dependency>
 
             <dependency>
