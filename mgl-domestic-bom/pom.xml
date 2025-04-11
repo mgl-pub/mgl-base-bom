@@ -44,7 +44,7 @@
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
 
-        <revision>2025.1.1</revision>
+        <revision>2025.1.2</revision>
         <warm-flow.version>1.6.8</warm-flow.version>
         <anyline.version>8.7.2-20250312</anyline.version>
         <hutool.version>5.8.36</hutool.version>
@@ -63,7 +63,7 @@
 
         <fastexcel.version>1.1.0</fastexcel.version>
 
-        <sa-token.version>1.41.0</sa-token.version>
+        <sa-token.version>1.42.0</sa-token.version>
     </properties>
 
     <dependencies>
