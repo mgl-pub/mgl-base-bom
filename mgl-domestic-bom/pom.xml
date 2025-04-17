@@ -61,7 +61,7 @@
 
         <caffeine.version>3.2.0</caffeine.version>
 
-        <fastexcel.version>1.1.0</fastexcel.version>
+        <fastexcel.version>1.2.0</fastexcel.version>
 
         <sa-token.version>1.42.0</sa-token.version>
     </properties>
