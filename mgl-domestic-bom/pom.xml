@@ -63,7 +63,8 @@
 
         <fastexcel.version>1.2.0</fastexcel.version>
 
-        <sa-token.version>1.42.0</sa-token.version>
+<!--        1.42.0 websocket下报错，未得到解决，暂退回到41 -->
+        <sa-token.version>1.41.0</sa-token.version>
     </properties>
 
     <dependencies>
