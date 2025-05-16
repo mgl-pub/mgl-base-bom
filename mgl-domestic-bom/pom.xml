@@ -46,7 +46,7 @@
 
         <revision>2025.1.2</revision>
         <warm-flow.version>1.6.8</warm-flow.version>
-        <anyline.version>8.7.2-20250312</anyline.version>
+        <anyline.version>8.7.2-20250515</anyline.version>
         <hutool.version>5.8.36</hutool.version>
         <snail-job.version>1.4.0</snail-job.version>
         <sms4j.version>3.3.4</sms4j.version>
