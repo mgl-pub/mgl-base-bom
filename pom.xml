@@ -25,14 +25,14 @@
         </developer>
     </developers>
     <scm>
-        <url>https://mgl.tech</url>
+        <url>https://github.com/mgl-pub/mgl-base-bom</url>
     </scm>
     <url>
-        https://mgl.tech/p/mgl-base
+        https://github.com/mgl-pub/mgl-base-bom
     </url>
 
     <properties>
-        <revision>2025.1.2</revision>
+        <revision>2025.5.1</revision>
         <resource.delimiter>@</resource.delimiter>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>

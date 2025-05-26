@@ -37,6 +37,7 @@
     <artifactId>mgl-third-bom</artifactId>
 
     <properties>
+        <revision>2025.5.1</revision>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -44,39 +45,38 @@
 
         <flatten-maven-plugin.version>1.7.0</flatten-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
-        <revision>2025.1.2</revision>
 
-        <jpay.version>2.9.11</jpay.version>
+        <jpay.version>2.9.12.1-17</jpay.version>
         <json.version>20231013</json.version>
 
         <bouncycastle.version>1.80</bouncycastle.version>
         <bcprov-jdk15on.version>1.70</bcprov-jdk15on.version>
 
-        <snakeyaml.version>2.3</snakeyaml.version>
+        <snakeyaml.version>2.4</snakeyaml.version>
 
         <!-- 统一 guava 版本 解决隐式漏洞问题 -->
-        <guava.version>33.3.1-jre</guava.version>
+        <guava.version>33.4.8-jre</guava.version>
 
-        <protobuf-java.version>4.29.2</protobuf-java.version>
+        <protobuf-java.version>4.31.0</protobuf-java.version>
 
         <okhttp.version>4.12.0</okhttp.version>
 
 
         <!--apache start-->
         <commons-compress.version>1.27.1</commons-compress.version>
-        <commons-io.version>2.18.0</commons-io.version>
+        <commons-io.version>2.19.0</commons-io.version>
         <commons-codec.version>1.17.1</commons-codec.version>
-        <commons-exec.version>1.4.0</commons-exec.version>
+        <commons-exec.version>1.5.0</commons-exec.version>
         <commons-fileupload2.version>2.0.0-M2</commons-fileupload2.version>
         <commons-lang3.version>3.17.0</commons-lang3.version>
-        <commons-text.version>1.13.0</commons-text.version>
+        <commons-text.version>1.13.1</commons-text.version>
         <commons-email.version>1.6.0</commons-email.version>
         <commons-crypto.version>1.2.0</commons-crypto.version>
-        <commons-csv.version>1.12.0</commons-csv.version>
-        <commons-collections4.version>4.5.0-M2</commons-collections4.version>
+        <commons-csv.version>1.14.0</commons-csv.version>
+        <commons-collections4.version>4.5.0</commons-collections4.version>
 
-        <apm-toolkit>9.3.0</apm-toolkit>
-        <poi.version>5.3.0</poi.version>
+        <apm-toolkit.version>9.4.0</apm-toolkit.version>
+        <poi.version>5.4.1</poi.version>
 
         <!--apache end-->
 
@@ -84,7 +84,7 @@
         <parsson.version>1.1.7</parsson.version>
         <!--        eclipse end-->
 
-        <vertx-web.version>4.5.9</vertx-web.version>
+        <vertx-web.version>5.0.0</vertx-web.version>
 
         <dom4j.version>2.1.4</dom4j.version>
 
@@ -97,7 +97,7 @@
         <!--        <hibernate-hikaricp.version>6.6.1.Final</hibernate-hikaricp.version>-->
 
 
-        <oshi.version>6.8.0</oshi.version>
+        <oshi.version>6.8.1</oshi.version>
 
         <jjwt.version>0.12.6</jjwt.version>
 
@@ -121,26 +121,24 @@
         <thumbnailator.version>0.4.20</thumbnailator.version>
         <jave.version>3.5.0</jave.version>
         <UserAgentUtils.version>1.21</UserAgentUtils.version>
-        <minio.version>8.5.14</minio.version>
+        <minio.version>8.5.17</minio.version>
 
-        <jsqlparser.version>5.1</jsqlparser.version>
+        <jsqlparser.version>5.3</jsqlparser.version>
 
         <webjars-locator-core.version>0.59</webjars-locator-core.version>
         <element-plus.version>2.1.0</element-plus.version>
 
-        <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
-
-        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
-
         <icu4j.version>76.1</icu4j.version>
 
-
         <logback-core.version>1.5.15</logback-core.version>
-
 
         <slf4j-bom.version>2.0.17</slf4j-bom.version>
 
         <itextpdf.version>9.1.0</itextpdf.version>
+
+        <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
+
+        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
     </properties>
 
     <dependencies>
@@ -495,13 +493,13 @@
             <dependency>
                 <groupId>org.apache.skywalking</groupId>
                 <artifactId>apm-toolkit-trace</artifactId>
-                <version>${apm-toolkit}</version>
+                <version>${apm-toolkit.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>org.apache.skywalking</groupId>
                 <artifactId>apm-toolkit-logback-1.x</artifactId>
-                <version>${apm-toolkit}</version>
+                <version>${apm-toolkit.version}</version>
             </dependency>
             <!--            apache end-->
 

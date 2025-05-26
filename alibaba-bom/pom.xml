@@ -20,7 +20,7 @@
     </description>
 
     <properties>
-        <revision>2025.1.2</revision>
+        <revision>2025.5.1</revision>
         <project.encode>UTF-8</project.encode>
         <java.version>21</java.version>
         <kotlin.version>2.1.0</kotlin.version>
@@ -42,7 +42,7 @@
         <sentinel.version>1.8.8</sentinel.version>
         <seata.version>2.3.0</seata.version>
 <!--        <seata.version>2.2.0</seata.version>-->
-        <nacos-client.version>2.5.1</nacos-client.version>
+        <nacos-client.version>3.0.1</nacos-client.version>
         <!--        <nacos-client.version>2.3.3</nacos-client.version>-->
         <dubbo-filter-seata.version>3.3.1</dubbo-filter-seata.version>
         <!--        <nacos-client.version>2.2.1</nacos-client.version>-->

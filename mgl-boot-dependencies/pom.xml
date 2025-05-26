@@ -31,14 +31,14 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2025.1.2</revision>
-        <mgl-boot.version>2025.1.1</mgl-boot.version>
-        <spring-boot.version>3.4.4</spring-boot.version>
+        <revision>2025.5.1</revision>
+        <mgl-boot.version>2025.5.1</mgl-boot.version>
+        <spring-boot.version>3.5.0</spring-boot.version>
         <spring-cloud.version>2024.0.1</spring-cloud.version>
         <spring-cloud-vault.version>4.2.1</spring-cloud-vault.version>
 
         <java.version>21</java.version>
-        <kotlin.version>2.1.0</kotlin.version>
+        <kotlin.version>2.1.21</kotlin.version>
         <resource.delimiter>@</resource.delimiter>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -48,11 +48,11 @@
         <spring-context-support.version>6.2.1</spring-context-support.version>
 
 
-        <spring-boot-admin.version>3.4.5</spring-boot-admin.version>
+        <spring-boot-admin.version>3.4.7</spring-boot-admin.version>
 
         <hibernate.version>6.6.11.Final</hibernate.version>
         <!--        <hibernate.version>6.2.6.Final</hibernate.version>-->
-<!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
+        <!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
         <hibernate-validator.version>9.0.0.CR1</hibernate-validator.version>
 
         <mysql.version>9.2.0</mysql.version>
@@ -74,21 +74,21 @@
 
         <jaxb-api.version>2.4.0-b180830.0359</jaxb-api.version>
 
-        <swagger.core.version>2.2.29</swagger.core.version>
-        <springdoc-openapi.version>2.8.6</springdoc-openapi.version>
-        <springdoc-openapi-starter.version>2.8.6</springdoc-openapi-starter.version>
+        <swagger.core.version>2.2.32</swagger.core.version>
+        <springdoc-openapi.version>2.8.8</springdoc-openapi.version>
+        <springdoc-openapi-starter.version>2.8.8</springdoc-openapi-starter.version>
 
 
         <lock4j.version>2.2.7</lock4j.version>
 
 
-        <xxl-job.version>3.0.0</xxl-job.version>
+        <xxl-job.version>3.1.0</xxl-job.version>
         <powerjob.version>5.1.1</powerjob.version>
         <powerjob-beta.version>5.0.1-beta</powerjob-beta.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
-        <logstash.version>8.0</logstash.version>
-        <elasticsearch.version>8.17.3</elasticsearch.version>
+        <logstash.version>8.1</logstash.version>
+        <elasticsearch.version>9.0.1</elasticsearch.version>
         <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
         <elasticsearch-rest-high.version>7.17.28</elasticsearch-rest-high.version>
         <!--
@@ -96,14 +96,14 @@
         -->
 
         <!-- OSS 配置 -->
-        <aws-java-sdk-s3.version>1.12.773</aws-java-sdk-s3.version>
+        <aws-java-sdk-s3.version>1.12.783</aws-java-sdk-s3.version>
 
-        <software.amazon.awssdk.version>2.28.21</software.amazon.awssdk.version>
+        <software.amazon.awssdk.version>2.31.50</software.amazon.awssdk.version>
 
         <!-- SMS 配置 -->
-        <tencent.sms.version>3.1.744</tencent.sms.version>
+        <tencent.sms.version>3.1.1179</tencent.sms.version>
         <jakarta.mail.version>2.0.1</jakarta.mail.version>
-        <jakarta.servlet-api.version>6.1.0-M1</jakarta.servlet-api.version>
+        <jakarta.servlet-api.version>6.1.0</jakarta.servlet-api.version>
         <javax.servlet-api.version>4.0.1</javax.servlet-api.version>
 
         <therapi-runtime-javadoc.version>0.15.0</therapi-runtime-javadoc.version>
@@ -113,7 +113,7 @@
         <mapstruct-plus.version>1.4.8</mapstruct-plus.version>
         <!--        <mapstruct-plus.lombok.version>0.2.0</mapstruct-plus.lombok.version>-->
 
-        <lombok.version>1.18.36</lombok.version>
+        <lombok.version>1.18.38</lombok.version>
         <postgresql.version>42.7.5</postgresql.version>
 
         <oracle-jdbc.version>23.3.0.23.09</oracle-jdbc.version>
@@ -153,7 +153,7 @@
 
         <waffle-jna.version>3.5.1</waffle-jna.version>
 
-        <spring-ai.version>1.0.3</spring-ai.version>
+        <spring-ai-bom.version>1.0.0</spring-ai-bom.version>
 
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
     </properties>
@@ -422,13 +422,13 @@
                         </goals>
                     </execution>
                 </executions>
-<!--                <configuration>
-                    <gpgArguments>
-                        <arg>&#45;&#45;batch</arg>
-                        <arg>&#45;&#45;pinentry-mode</arg>
-                        <arg>loopback</arg>
-                    </gpgArguments>
-                </configuration>-->
+                <!--                <configuration>
+                                    <gpgArguments>
+                                        <arg>&#45;&#45;batch</arg>
+                                        <arg>&#45;&#45;pinentry-mode</arg>
+                                        <arg>loopback</arg>
+                                    </gpgArguments>
+                                </configuration>-->
             </plugin>
             <plugin>
                 <groupId>org.sonatype.central</groupId>
@@ -484,6 +484,14 @@
                             <type>pom</type>
                             <scope>import</scope>
                         </dependency>-->
+
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai-bom.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
 
             <!--kotlin扩展库-->
             <dependency>

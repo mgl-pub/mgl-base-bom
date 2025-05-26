@@ -44,30 +44,30 @@
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
 
-        <revision>2025.1.2</revision>
+        <revision>2025.5.1</revision>
         <warm-flow.version>1.7.2</warm-flow.version>
 
-        <anyline.version>8.7.2-20250515</anyline.version>
+        <anyline.version>8.7.2-20250520</anyline.version>
         <anyline-postgresql.version>8.7.2-20250509</anyline-postgresql.version>
 
-        <hutool.version>5.8.36</hutool.version>
-        <snail-job.version>1.4.0</snail-job.version>
-        <sms4j.version>3.3.4</sms4j.version>
+        <hutool.version>5.8.38</hutool.version>
+        <snail-job.version>1.5.0</snail-job.version>
+        <sms4j.version>3.3.5</sms4j.version>
 
         <justauth.version>1.16.7</justauth.version>
         <justauth-spring-boot-starter.version>1.4.0</justauth-spring-boot-starter.version>
 
         <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
-        <easy-es.version>2.1.0</easy-es.version>
+        <easy-es.version>3.0.0</easy-es.version>
 
-        <redisson.version>3.45.1</redisson.version>
+        <redisson.version>3.47.0</redisson.version>
 
         <caffeine.version>3.2.0</caffeine.version>
 
         <fastexcel.version>1.2.0</fastexcel.version>
 
 <!--        1.42.0 websocket下报错，未得到解决，暂退回到41 -->
-        <sa-token.version>1.41.0</sa-token.version>
+        <sa-token.version>1.43.0</sa-token.version>
     </properties>
 
     <dependencies>
