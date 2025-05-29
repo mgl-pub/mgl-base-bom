@@ -60,7 +60,7 @@
         <!--<easy-es.version>v2.0.0-beta2</easy-es.version>-->
         <easy-es.version>3.0.0</easy-es.version>
 
-        <redisson.version>3.47.0</redisson.version>
+        <redisson.version>3.48.0</redisson.version>
 
         <caffeine.version>3.2.0</caffeine.version>
 
