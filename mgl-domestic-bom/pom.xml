@@ -45,10 +45,10 @@
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
 
         <revision>2025.5.1</revision>
-        <warm-flow.version>1.7.2</warm-flow.version>
+        <warm-flow.version>1.7.3</warm-flow.version>
 
-        <anyline.version>8.7.2-20250520</anyline.version>
-        <anyline-postgresql.version>8.7.2-20250509</anyline-postgresql.version>
+        <anyline.version>8.7.2-jdk21-20250520</anyline.version>
+        <anyline-postgresql.version>8.7.2-jdk21-20250520</anyline-postgresql.version>
 
         <hutool.version>5.8.38</hutool.version>
         <snail-job.version>1.5.0</snail-job.version>

@@ -138,6 +138,8 @@
 
         <lucene-analyzers-icu.version>8.11.4</lucene-analyzers-icu.version>
 
+        <moneta.version>1.4.2</moneta.version>
+
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
     </properties>
 
@@ -148,6 +150,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.javamoney</groupId>
+                <artifactId>moneta</artifactId>
+                <version>${moneta.version}}</version>
+            </dependency>
+
             <dependency>
                 <groupId>com.itextpdf</groupId>
                 <artifactId>kernel</artifactId>
