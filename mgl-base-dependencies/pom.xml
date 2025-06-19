@@ -39,7 +39,7 @@
         <buildNumber>0.1</buildNumber>
         <mgl-annotation.version>3.0</mgl-annotation.version>
         <mgl-entity.version>3.1</mgl-entity.version>
-        <mgl-exception.version>5.0.0</mgl-exception.version>
+        <mgl-exception.version>2025.5.1</mgl-exception.version>
         <mgl-constants.version>3.1</mgl-constants.version>
         <mgl-templates.version>3.0</mgl-templates.version>
         <mgl-res.version>3.0</mgl-res.version>
