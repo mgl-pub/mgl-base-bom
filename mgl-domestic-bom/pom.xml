@@ -44,7 +44,7 @@
         <maven-gpg-plugin.version>3.2.7</maven-gpg-plugin.version>
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
 
-        <revision>2025.5.1</revision>
+        <revision>2025.7.1</revision>
         <warm-flow.version>1.7.3</warm-flow.version>
 
         <anyline.version>8.7.2-jdk21-20250520</anyline.version>

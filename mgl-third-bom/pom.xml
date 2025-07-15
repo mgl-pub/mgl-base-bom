@@ -37,7 +37,7 @@
     <artifactId>mgl-third-bom</artifactId>
 
     <properties>
-        <revision>2025.5.1</revision>
+        <revision>2025.7.1</revision>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
