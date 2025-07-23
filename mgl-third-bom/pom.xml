@@ -141,6 +141,9 @@
         <moneta.version>1.4.5</moneta.version>
 
         <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
+
+        <tika-core.version>3.2.1</tika-core.version>
+
     </properties>
 
     <dependencies>
@@ -150,6 +153,12 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.apache.tika</groupId>
+                <artifactId>tika-core</artifactId>
+                <version>${tika-core.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>org.javamoney</groupId>
                 <artifactId>moneta</artifactId>
