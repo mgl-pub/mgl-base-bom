@@ -140,7 +140,7 @@
 
         <moneta.version>1.4.5</moneta.version>
 
-        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.8.0</central-publishing-maven-plugin.version>
 
         <tika-core.version>3.2.1</tika-core.version>
 

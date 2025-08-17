@@ -155,7 +155,7 @@
 
         <spring-ai-bom.version>1.0.0</spring-ai-bom.version>
 
-        <central-publishing-maven-plugin.version>0.7.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.8.0</central-publishing-maven-plugin.version>
     </properties>
 
     <build>
