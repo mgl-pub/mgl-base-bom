@@ -31,9 +31,9 @@
     <description>版本文件</description>
     <properties>
         <project.encode>UTF-8</project.encode>
-        <revision>2025.7.1</revision>
+        <revision>2025.9.1</revision>
         <mgl-boot.version>2025.5.1</mgl-boot.version>
-        <spring-boot.version>3.5.3</spring-boot.version>
+        <spring-boot.version>3.5.5</spring-boot.version>
         <spring-cloud.version>2024.0.1</spring-cloud.version>
         <spring-cloud-vault.version>4.3.0</spring-cloud-vault.version>
 
@@ -55,15 +55,15 @@
         <!--        <hibernate-validator.version>8.0.2.Final</hibernate-validator.version>-->
         <hibernate-validator.version>9.0.0.CR1</hibernate-validator.version>
 
-        <mysql.version>9.2.0</mysql.version>
+        <mysql.version>9.4.0</mysql.version>
 
         <mybatis.version>3.5.19</mybatis.version>
 
         <mybatis-boot-starter.version>3.0.5</mybatis-boot-starter.version>
 
-        <mybatis-flex.version>1.11.0</mybatis-flex.version>
+        <mybatis-flex.version>1.11.1</mybatis-flex.version>
 
-        <mybatis-plus.version>3.5.12</mybatis-plus.version>
+        <mybatis-plus.version>3.5.14</mybatis-plus.version>
 
 
         <p6spy.version>3.9.1</p6spy.version>
@@ -83,12 +83,12 @@
 
 
         <xxl-job.version>3.1.0</xxl-job.version>
-        <powerjob.version>5.1.1</powerjob.version>
+        <powerjob.version>5.1.2</powerjob.version>
         <powerjob-beta.version>5.0.1-beta</powerjob-beta.version>
 
         <!--  <lombok.version>1.18.24</lombok.version>-->
         <logstash.version>8.1</logstash.version>
-        <elasticsearch.version>9.0.1</elasticsearch.version>
+        <elasticsearch.version>9.1.4</elasticsearch.version>
         <!--        <elasticsearch.version>8.13.4</elasticsearch.version>-->
         <elasticsearch-rest-high.version>7.17.28</elasticsearch-rest-high.version>
         <!--
@@ -98,7 +98,7 @@
         <!-- OSS 配置 -->
         <aws-java-sdk-s3.version>1.12.783</aws-java-sdk-s3.version>
 
-        <software.amazon.awssdk.version>2.31.50</software.amazon.awssdk.version>
+        <software.amazon.awssdk.version>2.33.4</software.amazon.awssdk.version>
 
         <!-- SMS 配置 -->
         <tencent.sms.version>3.1.1179</tencent.sms.version>
@@ -145,7 +145,7 @@
         <maven-surefire-plugin.version>3.2.5</maven-surefire-plugin.version>
         <maven-war-plugin.version>3.4.0</maven-war-plugin.version>
         <maven-gpg-plugin.version>3.2.4</maven-gpg-plugin.version>
-        <flatten-maven-plugin.version>1.7.0</flatten-maven-plugin.version>
+        <flatten-maven-plugin.version>1.7.2</flatten-maven-plugin.version>
         <maven-javadoc-plugin.vserion>3.6.3</maven-javadoc-plugin.vserion>
         <!-- end -->
 
@@ -535,7 +535,7 @@
             <dependency>
                 <groupId>tech.powerjob</groupId>
                 <artifactId>powerjob</artifactId>
-                <version>${powerjob-beta.version}</version>
+                <version>${powerjob.version}</version>
             </dependency>
 
             <dependency>
